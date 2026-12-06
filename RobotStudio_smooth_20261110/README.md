@@ -5,7 +5,9 @@
 ![PyVista](https://img.shields.io/badge/3D-PyVista%20%2F%20VTK-1F6FB2)
 ![Windows](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)
 
-**Đồ án tốt nghiệp – Trương Xuân Du**
+**Phần mềm gốc trong đồ án tốt nghiệp của Trương Xuân Du**
+
+Kho này lưu bản điều chỉnh RobotStudio_smooth_20261110 dùng để tham khảo mã nguồn. Các thay đổi của bản điều chỉnh được mô tả trong [SMOOTH_PROFILE.md](SMOOTH_PROFILE.md). Xem [kho phần mềm gốc](https://github.com/VitaminDuuu/DATN_TRUONGXUANDU).
 
 ## Giới thiệu
 
@@ -47,14 +49,14 @@ với các mục tiêu:
 
 | | |
 |---|---|
-| ![Trang Home](docs/images/home.png) **Home** – thẻ số liệu, robot 3D, giá trị khớp, nhật ký | ![Trang Move](docs/images/move.png) **Move** – điều khiển khớp, toạ độ TCP, hệ trục TCP |
+| **Home** – thẻ số liệu, robot 3D, giá trị khớp, nhật ký | ![Trang Move](docs/images/move.png) **Move** – điều khiển khớp, toạ độ TCP, hệ trục TCP |
 | ![Step Mode](docs/images/move_step.png) **Step Mode** – đi đúng từng bước khớp / toạ độ | ![Auto đi thẳng](docs/images/move_linear.png) **Auto đi thẳng** – TCP tới X, Y, Z theo đường thẳng, giữ hướng |
 | ![Va chạm](docs/images/collision.png) **Chống va chạm** – khâu va chạm tô đỏ, robot bị khóa | ![Cập nhật điểm](docs/images/update_point.png) **Cập nhật điểm** – di chuyển robot rồi OK / CANCEL |
 | ![Program](docs/images/program.png) **Program** – kéo thả MoveJ / MoveL / Wait, chạy mô phỏng | ![Chạy thật](docs/images/program_real.png) **Chạy thật** – chương trình gửi xuống robot thật* |
 | ![Kết nối robot thật](docs/images/real_connected.png) **Kết nối robot thật** – tab Robot thật: trạng thái, bảng giám sát 7 động cơ, chế độ động cơ* | ![Thả động cơ](docs/images/release_motors.png) **Thả động cơ** – kéo tay robot (J1, J2 đang thả)* |
 | ![Hiệu chỉnh mốc 0](docs/images/zero_calib.png) **Hiệu chỉnh mốc 0** – mẫu đứng thẳng, chỉ dịch khớp đang hiệu chỉnh* | ![Setting – tab Hiệu chỉnh](docs/images/settings_calib.png) **Setting – tab Hiệu chỉnh** – mốc 0 các khớp, tỉ số truyền ray GX |
 | ![Setting – tab Chuyển động](docs/images/settings_motion.png) **Setting – tab Chuyển động** – giới hạn ray GX, ray khi giải IK, điểm Home | ![Giao diện tối](docs/images/dark_theme.png) **Giao diện tối** |
-| ![English](docs/images/english.png) **English** – đổi ngôn ngữ ngay, không khởi động lại | ![Khung 3D tự chọn màu](docs/images/view3d_custom.png) **Khung 3D** – nền chuyển màu, màu từng khâu tự chọn |
+| **English** – đổi ngôn ngữ ngay, không khởi động lại | ![Khung 3D tự chọn màu](docs/images/view3d_custom.png) **Khung 3D** – nền chuyển màu, màu từng khâu tự chọn |
 
 \* Ảnh chế độ robot thật được chụp với **bus động cơ giả lập** (không nối phần cứng), chỉ để minh hoạ giao diện.
 
@@ -96,16 +98,16 @@ với các mục tiêu:
 
 ## Chạy nhanh
 
-Yêu cầu: Windows 10/11, Python 3.10 trở lên.
+Yêu cầu: Windows 10/11, Python 3.10 trở lên. Mở terminal và chạy các lệnh dưới đây.
 
 ```bash
-git clone https://github.com/VitaminDuuu/DATN_TRUONGXUANDU.git
-cd DATN_TRUONGXUANDU
+git clone https://github.com/hoangchien514514-lang/Control-Actuator.git
+cd Control-Actuator/RobotStudio_smooth_20261110
 pip install -r requirements.txt
 python robot_studio.py
 ```
 
-Không muốn cài Python? Tải file `.zip` đóng gói sẵn ở mục **Releases** của repo, giải nén rồi mở `Robot_Simulation\Robot_Simulation.exe` ([mục 9](#9-cài-đặt-và-đóng-gói)).
+Bản chạy Windows được tải qua [GitHub Releases](https://github.com/hoangchien514514-lang/Control-Actuator/releases/tag/robotstudio-smooth-20261110). Giải nén toàn bộ gói để các tệp trong _internal nằm cạnh Robot_Simulation.exe.
 
 ## Mục lục
 
@@ -178,7 +180,7 @@ Mở phần mềm là cửa sổ **tự phóng to đầy màn hình**, vẫn gi�
 
 ## 3. Trang Home – tổng quan và nhật ký
 
-![Trang Home](docs/images/home.png)
+
 
 - **Hàng thẻ số liệu**:
   - *Trạng thái*: Sẵn sàng / Đang chạy (xanh) / Tạm dừng (cam), kèm số điểm và số lệnh của chương trình;
@@ -420,7 +422,7 @@ Cổng đã lưu đang rút thì ô cổng tạm hiện cổng khác nhưng khô
 ### 6.1. Ngôn ngữ
 **Tiếng Việt** (mặc định) / **English**, áp dụng **ngay** cho mọi trang, hộp thoại và dòng log mới.
 
-![Giao diện tiếng Anh](docs/images/english.png)
+
 
 ### 6.2. Giao diện (theme)
 - **Chế độ** Sáng / Tối (toàn bộ cửa sổ, ô nhập, hộp thoại, nền khung 3D).
@@ -670,7 +672,7 @@ Cách đo:
 
 ## 8. Thuật toán động học
 
-Toàn bộ nằm trong `kinematics/control_robot.py`. Công thức, **ví dụ tính bằng số từng bước** cho động học thuận theo bảng DH, Jacobian, động học ngược và bộ nội suy robot thật, kèm tài liệu tham khảo: [`docs/Dong_hoc_thuan_nguoc_7_truc.docx`](docs/Dong_hoc_thuan_nguoc_7_truc.docx).
+Toàn bộ nằm trong `kinematics/control_robot.py`. Công thức, **ví dụ tính bằng số từng bước** cho động học thuận theo bảng DH, Jacobian, động học ngược và bộ nội suy robot thật.
 
 Xem từng bước tính cho tư thế bất kỳ (dùng đúng bộ tính của phần mềm):
 
@@ -754,6 +756,8 @@ python tools/kinematics_steps.py ika 117.187 247.672 468.670 --rpy 95.129 32.401
 **Chạy từ mã nguồn** (đã kiểm tra trên Windows 10, Python 3.13):
 
 ```bash
+git clone https://github.com/hoangchien514514-lang/Control-Actuator.git
+cd Control-Actuator/RobotStudio_smooth_20261110
 pip install -r requirements.txt
 python robot_studio.py
 ```
@@ -884,9 +888,6 @@ DATN_TRUONGXUANDU/
 | `tools/check_lang.py` | Kiểm tra file ngôn ngữ |
 | `tools/build_release.py` | Build `.exe`, kiểm tra tài nguyên, nén `release/*.zip` |
 | `tools/make_icon.py` | Tạo `assets/logo.ico` từ `assets/Logo.png` |
-| `docs/Dong_hoc_thuan_nguoc_7_truc.docx` | Phụ lục tính toán: động học thuận theo bảng DH, Jacobian, động học ngược DLS trên Jacobian có trọng số, điều khiển thời gian thực, nội suy; ví dụ tính bằng số từng bước và kết quả kiểm tra |
-| `docs/Bao_cao_do_an_tot_nghiep.docx` | Khóa luận tốt nghiệp, định dạng theo lớp LaTeX [uet-graduation-latex](https://github.com/leduyquang753/uet-graduation-latex) (mẫu ĐH Công nghệ – ĐHQGHN) dựng lại trong Word: bìa và phụ bìa khung đôi, tóm tắt / lời cảm ơn / lời cam đoan, mục lục, danh sách hình / bảng / từ viết tắt, 5 chương, phương trình Word đánh số liên tục, tài liệu tham khảo theo ngôn ngữ, ảnh giao diện hiện tại |
-| `docs/So_sanh_DH_va_CAD_PoE.docx` | So sánh động học thuận DH và chuỗi biến đổi CAD (PoE), bảng DH và kiểm chứng bằng số |
 | `docs/robstride_7_motor.md` | Hướng dẫn 7 động cơ RobStride, danh sách kiểm tra |
 | `docs/so_do_khoi_tong_the.drawio` | Sơ đồ khối tổng thể dự án (mở bằng draw.io / diagrams.net): 6 khối chính → module → chức năng |
 
