@@ -1,0 +1,69 @@
+{
+  "_meta": {
+    "name": {"vi": "Sáng", "en": "Light"},
+    "icon": "☀",
+    "order": 1,
+    "dark": false,
+    "qt_style": "default",
+    "palette": false
+  },
+  "colors": {
+    "window_bg": "#E8EAED",
+    "card_bg": "#FFFFFF",
+    "panel_bg": "#FAFAFA",
+    "panel_alt_bg": "#F0F2F5",
+    "tab_bg": "#EEEEEE",
+    "input_bg": "#FFFFFF",
+    "text": "#333333",
+    "text_muted": "#555555",
+    "text_hint": "#888888",
+    "text_faint": "#999999",
+    "border": "#E0E0E0",
+
+    "top_bar_bg": "#FFFFFF",
+    "top_bar_border": "#DDDDDD",
+    "clock_text": "#1B4F72",
+
+    "sidebar_bg": "@accent",
+    "sidebar_text": "@on_accent",
+    "sidebar_hover": "rgba(255, 255, 255, 0.2)",
+    "nav_active_bg": "#FFFFFF",
+    "nav_active_text": "@accent",
+    "play_hover": "#E0E0E0",
+    "slider_groove": "#E6E6E6",
+
+    "power_bg": "#555555",
+    "power_text": "#FFFFFF",
+    "view_bg": "#FFFFFF",
+    "view_border": "#EEEEEE",
+    "view_border_dashed": "#CCCCCC",
+    "nav_panel_bg": "rgba(255, 255, 255, 0.5)",
+    "toggle_border": "#CCCCCC",
+    "toggle_text": "#999999",
+    "disabled_text": "#BDBDBD",
+    "disabled_border": "#E0E0E0",
+
+    "status_info": "#555555",
+    "status_ok": "#2E7D32",
+    "status_warn": "#E65100",
+    "status_error": "#C62828",
+    "log_info": "#333333",
+    "log_debug": "#888888",
+    "log_warning": "#E65100",
+    "log_error": "#C62828",
+
+    "cmd_movej_bg": "#E3F2FD",
+    "cmd_movej_fg": "#0D47A1",
+    "cmd_movel_bg": "#E8F5E9",
+    "cmd_movel_fg": "#1B5E20",
+    "cmd_wait_bg": "#F3E5F5",
+    "cmd_wait_fg": "#6A1B9A",
+    "cmd_missing_fg": "#C62828",
+    "list_placeholder": "#9E9E9E",
+
+    "waypoint": "#FF5722",
+    "waypoint_label_text": "#BF360C",
+    "waypoint_label_bg": "#FFFFFF",
+    "axes_text": "#000000"
+  }
+}

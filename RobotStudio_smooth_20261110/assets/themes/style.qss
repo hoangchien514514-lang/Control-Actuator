@@ -1,0 +1,175 @@
+/* =====================================================================
+   STYLESHEET DÙNG CHUNG CHO MỌI THEME
+   - $ten_mau được thay bằng màu trong themes/<theme>.json (+ họ màu tính từ màu chủ đạo $accent)
+   - Widget chọn style qua thuộc tính "role" (set_role trong theme.py), trạng thái qua "state" / "active"
+   ===================================================================== */
+
+/* ---------------- Nền chung ---------------- */
+QMainWindow { background-color: $window_bg; }
+QWidget[role="page"] { background-color: $window_bg; }
+QWidget[role="transparent"] { background: transparent; }
+QWidget[role="cardInner"] { background-color: $card_bg; }
+QToolTip { color: $text; background-color: $card_bg; border: 1px solid $border; padding: 4px; }
+
+/* ---------------- Thanh trên cùng (đồng hồ) ---------------- */
+QFrame[role="topBar"] { background-color: $top_bar_bg; border: none; border-bottom: 1px solid $top_bar_border; }
+/* Nhãn chế độ chạy: xám = mô phỏng, cam = đang kết nối, xanh = đang điều khiển robot thật */
+QLabel[role="modeBadge"] { border-radius: 10px; padding: 3px 12px; font-weight: bold; font-size: 12px; color: $text_muted; background-color: $panel_alt_bg; }
+QLabel[role="modeBadge"][state="connecting"] { color: #FFFFFF; background-color: $status_warn; }
+QLabel[role="modeBadge"][state="real"] { color: #FFFFFF; background-color: $status_ok; }
+/* Thanh cảnh báo va chạm (robot bị khóa) */
+QFrame[role="collisionBar"] { background-color: $status_error; border-radius: 12px; }
+QLabel[role="collisionText"] { color: #FFFFFF; font-weight: bold; font-size: 12px; background: transparent; }
+QPushButton[role="unlockBtn"] { color: $status_error; background-color: #FFFFFF; border: none; border-radius: 9px; padding: 3px 12px; font-weight: bold; }
+QPushButton[role="unlockBtn"]:hover { background-color: #FFE5E5; }
+/* Nút DỪNG KHẨN CẤP ở thanh trên cùng (phím Esc) */
+QPushButton[role="estopBtn"] { color: #FFFFFF; background-color: #D32F2F; border: 2px solid #B71C1C; border-radius: 14px; padding: 2px 14px; font-weight: bold; font-size: 12px; }
+QPushButton[role="estopBtn"]:hover { background-color: #E53935; }
+QPushButton[role="estopBtn"]:pressed { background-color: #B71C1C; }
+QLabel[role="clock"] { font-weight: bold; font-size: 15px; color: $clock_text; border: none; background: transparent; }
+
+/* ---------------- Thanh điều hướng bên trái ---------------- */
+/* Nút điều hướng và nút chạy được vẽ trong sidebar.py (màu sidebar_text / nav_active_bg / nav_active_text) */
+QWidget[role="sidebar"] { background-color: $sidebar_bg; }
+QFrame[role="speedBox"] { background-color: $sidebar_hover; border: none; border-radius: 12px; }
+QPushButton[role="speedPct"] { color: $sidebar_text; font-size: 20px; font-weight: bold; border: none; border-radius: 8px; background: transparent; padding: 2px 0; }
+QPushButton[role="speedPct"]:hover { background-color: $sidebar_hover; }
+QLabel[role="sidebarSmall"] { color: $sidebar_text; font-size: 11px; border: none; background: transparent; }
+
+/* Khung nổi chỉnh tốc độ % */
+QFrame[role="speedPopup"] { background-color: $card_bg; border: 1px solid $border; border-radius: 16px; }
+QSlider[role="speedSlider"] { background: transparent; }
+QSlider[role="speedSlider"]::groove:horizontal { height: 12px; background: $slider_groove; border-radius: 6px; }
+QSlider[role="speedSlider"]::sub-page:horizontal { background: $accent_mid; border-radius: 6px; }
+QSlider[role="speedSlider"]::handle:horizontal { background: $accent; width: 56px; margin: -6px 0; border-radius: 12px; }
+
+/* ---------------- Thẻ (card) ---------------- */
+QFrame[role="card"] { background-color: $card_bg; border-radius: 10px; }
+QLabel[role="cardTitle"] { font-size: 14px; font-weight: bold; color: $text; }
+QLabel[role="pageTitle"] { font-size: 20px; font-weight: bold; color: $text; }
+
+/* ---------------- Chữ ---------------- */
+QLabel[role="muted"] { color: $text_muted; }
+QLabel[role="hint"] { color: $text_hint; font-size: 11px; }
+QLabel[role="caption"] { color: $text_faint; font-size: 12px; border: none; }
+QLabel[role="fieldLabel"] { color: $text_hint; font-size: 12px; font-weight: bold; border: none; background: transparent; }
+QLabel[role="unitLabel"] { color: $text_hint; border: none; background: transparent; }
+QLabel[role="jointLabel"] { color: $text; font-weight: bold; border: none; background: transparent; }
+
+/* Dòng trạng thái: đổi màu theo thuộc tính state */
+QLabel[role="status"] { font-size: 12px; border: none; background: transparent; color: $status_info; }
+QLabel[role="statusBold"] { font-weight: bold; color: $status_info; }
+QLabel[role="status"][state="ok"], QLabel[role="statusBold"][state="ok"] { color: $status_ok; }
+QLabel[role="status"][state="warn"], QLabel[role="statusBold"][state="warn"] { color: $status_warn; }
+QLabel[role="status"][state="error"], QLabel[role="statusBold"][state="error"] { color: $status_error; }
+
+/* ---------------- Nút ---------------- */
+QPushButton[role="accentOutlineSm"] { color: $accent; border: 1px solid $accent; border-radius: 6px; padding: 5px 10px; background-color: $input_bg; font-weight: bold; }
+QPushButton[role="accentOutlineSm"]:hover { background-color: $accent_soft; }
+QPushButton[role="accentOutlineSm"]:disabled { color: $disabled_text; border-color: $disabled_border; }
+
+QPushButton[role="accentFill"] { color: $on_accent; border: none; border-radius: 6px; padding: 7px 14px; background-color: $accent; font-weight: bold; }
+QPushButton[role="accentFill"]:hover { background-color: $accent_hover; }
+QPushButton[role="accentFill"]:disabled { background-color: $accent_light; }
+
+QPushButton[role="neutralOutline"] { color: $text; border: 1px solid $border; border-radius: 6px; padding: 7px 14px; background-color: $input_bg; font-weight: bold; }
+QPushButton[role="neutralOutline"]:hover { border-color: $accent; color: $accent; }
+QPushButton[role="neutralOutline"]:pressed { background-color: $accent_soft; }
+
+/* Nút Home / Zero / Auto (trang Move): trung tính, chỉ nổi màu chủ đạo khi đang bấm / nhấn giữ */
+QPushButton[role="holdAction"] { color: $text; border: 1px solid $border; border-radius: 6px; padding: 7px 14px; background-color: $input_bg; font-weight: bold; }
+QPushButton[role="holdAction"]:hover { border-color: $accent; color: $accent; }
+QPushButton[role="holdAction"]:pressed { background-color: $accent; border-color: $accent; color: $on_accent; }
+QPushButton[role="holdAction"]:disabled { color: $disabled_text; border-color: $disabled_border; }
+
+/* Nút gạt chọn chế độ (trang Move) */
+QFrame[role="modeBar"] { background-color: $panel_alt_bg; border-radius: 10px; }
+QPushButton[role="modeTab"] { background: transparent; color: $text_muted; border: none; border-radius: 8px; padding: 7px 12px; font-weight: bold; font-size: 13px; }
+QPushButton[role="modeTab"]:hover { color: $accent; }
+QPushButton[role="modeTab"][active="true"] { background-color: $card_bg; color: $accent; }
+
+
+
+/* Thả động cơ (kéo tay, trang Move): nút Thả / Giữ động cơ + nút chọn khớp; đang thả -> màu cảnh báo */
+QPushButton[role="brakeBtn"] { color: $text; border: 1px solid $border; border-radius: 6px; padding: 4px 10px; background-color: $input_bg; font-weight: bold; }
+QPushButton[role="brakeBtn"]:hover { border-color: $status_warn; color: $status_warn; }
+QPushButton[role="brakeBtn"][active="true"] { color: #FFFFFF; background-color: $status_warn; border-color: $status_warn; }
+QPushButton[role="jointChip"] { color: $text_muted; border: 1px solid $border; border-radius: 10px; padding: 2px 7px; background: transparent; font-size: 11px; font-weight: bold; }
+QPushButton[role="jointChip"]:hover { border-color: $accent; }
+QPushButton[role="jointChip"]:checked { color: $accent; border-color: $accent; background-color: $accent_soft; }
+QPushButton[role="jointChip"][state="free"] { color: #FFFFFF; border-color: $status_warn; background-color: $status_warn; }
+
+/* Nút ◄ ► từng khớp */
+QPushButton[role="jointBtn"] { color: $text_muted; border: none; border-radius: 7px; background-color: $panel_alt_bg; font-size: 15px; }
+QPushButton[role="jointBtn"]:hover { color: $accent; background-color: $accent_soft; }
+QPushButton[role="jointBtn"]:pressed { color: $on_accent; background-color: $accent; }
+QPushButton[role="jointBtn"]:disabled { color: $disabled_border; background-color: transparent; }
+
+/* Nút Base / TCP trên khung 3D */
+QPushButton[role="viewToggle"] { background-color: $input_bg; border: 1px solid $toggle_border; border-radius: 6px; color: $toggle_text; font-weight: bold; font-size: 11px; }
+QPushButton[role="viewToggle"]:hover { border: 1px solid $accent; color: $accent; }
+QPushButton[role="viewToggle"]:checked { border: 2px solid $accent; color: $accent; }
+
+/* Nút tròn OK / CANCEL */
+QPushButton[role="roundAction"] { border: 2px solid $accent; border-radius: 24px; color: $accent; font-size: 22px; font-weight: bold; background-color: $input_bg; }
+QPushButton[role="roundAction"]:hover { background-color: $accent_soft; }
+QPushButton[role="roundAction"]:pressed { background-color: $accent_border; }
+
+/* Nút chọn 1 trong nhiều (trang Cài đặt) */
+QPushButton[role="segment"] { color: $text; border: 1px solid $border; border-radius: 8px; padding: 8px 18px; background-color: $input_bg; font-weight: bold; }
+QPushButton[role="segment"]:hover { border-color: $accent; color: $accent; }
+QPushButton[role="segment"]:checked { background-color: $accent; border-color: $accent; color: $on_accent; }
+
+/* Thanh camera gọn ở góc khung 3D */
+QWidget[role="navPanel"] { background-color: $card_bg; border: 1px solid $border; border-radius: 8px; }
+QWidget[role="navPanel"] QPushButton { background: transparent; color: $text_muted; font-size: 15px; font-weight: bold; border: none; border-radius: 5px; padding: 0; }
+QWidget[role="navPanel"] QPushButton:hover { color: $accent; background-color: $accent_soft; }
+QWidget[role="navPanel"] QPushButton:pressed { color: $on_accent; background-color: $accent; }
+
+/* Đường phân cách kéo được giữa các vùng (trang Home, Move, Program): chỉ hiện khi rê chuột tới */
+QSplitter[role="splitter"] { background: transparent; }
+QSplitter[role="splitter"]::handle { background: transparent; }
+QSplitter[role="splitter"]::handle:hover { background-color: $accent_soft; border-radius: 4px; }
+QSplitter[role="splitter"]::handle:pressed { background-color: $accent_border; border-radius: 4px; }
+
+/* ---------------- Khung / ô nhập ---------------- */
+QScrollArea[role="bare"] { border: none; background: transparent; }
+QFrame[role="teachBar"] { background-color: $card_bg; border: 1px solid $accent_border; border-radius: 12px; }
+QLabel[role="teachTitle"] { font-size: 14px; font-weight: bold; color: $accent_text; border: none; }
+QFrame[role="view3d"] { background-color: $view_bg; border: 1px solid $view_border; }
+
+/* Ô nhập trang Move: viền trung tính, chỉ đổi sang màu chủ đạo khi đang nhập */
+QLineEdit[role="coordEdit"] { border: 1px solid $border; border-radius: 6px; padding: 6px; font-size: 14px; font-weight: bold; color: $text; background-color: $panel_bg; }
+QLineEdit[role="jointEdit"] { border: 1px solid $border; border-radius: 6px; padding: 4px 6px; color: $text; background-color: $panel_bg; }
+QLineEdit[role="coordEdit"]:focus, QLineEdit[role="jointEdit"]:focus { border-color: $accent; background-color: $input_bg; }
+/* Ô nhập bước (Step Mode, trang Move) và điểm Home (trang Setting) */
+QDoubleSpinBox[role="stepSpin"] { border: 1px solid $accent_border; border-radius: 6px; padding: 3px 4px; color: $text; background-color: $input_bg; }
+QDoubleSpinBox[role="stepSpin"]:focus { border-color: $accent; }
+
+QSlider[role="jointSlider"] { background: transparent; min-height: 22px; }
+QSlider[role="jointSlider"]::groove:horizontal { height: 4px; background: $slider_groove; border-radius: 2px; }
+QSlider[role="jointSlider"]::handle:horizontal { background: $accent; border: 2px solid $card_bg; width: 12px; height: 12px; margin: -6px 0; border-radius: 8px; }
+QSlider[role="jointSlider"]::handle:horizontal:hover { background: $accent_hover; }
+/* Robot thật: thanh trượt bị khoá, chỉ hiện vị trí -> nút tròn màu xám */
+QSlider[role="jointSlider"]::handle:horizontal:disabled { background: $text_hint; }
+
+/* Danh sách lệnh / điểm (trang Program) */
+QListWidget[role="list"] { border: 1px solid $border; border-radius: 6px; background-color: $panel_bg; color: $text; outline: none; }
+QListWidget[role="list"]::item { padding: 6px; margin: 2px 4px; border-radius: 5px; }
+QListWidget[role="list"]::item:selected { background-color: $accent; color: $on_accent; }
+
+/* Khung log */
+QPlainTextEdit[role="logView"] { background-color: $panel_bg; color: $text; border: 1px solid $border; border-radius: 6px; }
+
+/* ---------------- Trang Home ---------------- */
+QLabel[role="tileCaption"] { color: $text_hint; font-size: 12px; font-weight: bold; }
+QLabel[role="tileValue"] { color: $text; font-size: 22px; font-weight: bold; }
+QLabel[role="tileValue"][state="ok"] { color: $status_ok; }
+QLabel[role="tileValue"][state="warn"] { color: $status_warn; }
+QLabel[role="tileSub"] { color: $text_muted; font-size: 12px; }
+QLabel[role="jointValue"] { color: $text; font-family: Consolas, "Courier New", monospace; font-size: 13px; }
+QProgressBar[role="jointBar"] { background-color: $slider_groove; border: none; border-radius: 3px; }
+QProgressBar[role="jointBar"]::chunk { background-color: $accent; border-radius: 3px; }
+
+/* Ô màu (trang Cài đặt) */
+QPushButton[role="swatch"] { border-radius: 14px; }
