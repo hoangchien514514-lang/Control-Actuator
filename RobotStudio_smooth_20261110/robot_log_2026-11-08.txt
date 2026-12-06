@@ -1,0 +1,643 @@
+2026-11-08 10:22:49 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 10:22:49 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 10:22:49 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 10:22:58 | INFO    | App     | Đóng phần mềm
+2026-11-08 10:22:59 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 10:23:05 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM13 (921600 baud)…
+2026-11-08 10:23:09 | WARNING | Robot   | J6: sau khi tắt nguồn động cơ chỉ nhớ góc trong 1 vòng – có 2 vị trí khả dĩ, đã chọn 116.0. Kiểm tra lại trên mô hình 3D; sai thì đặt lại mốc 0
+2026-11-08 10:23:09 | WARNING | Robot   | GX: bù +3 vòng động cơ (động cơ chỉ nhớ góc trong 1 vòng sau khi tắt nguồn) – giá trị khớp 204.49
+2026-11-08 10:23:09 | WARNING | Robot   | GX: sau khi tắt nguồn động cơ chỉ nhớ góc trong 1 vòng – có 4 vị trí khả dĩ, đã chọn 204.5. Kiểm tra lại trên mô hình 3D; sai thì đặt lại mốc 0
+2026-11-08 10:23:09 | WARNING | Robot   | Không kết nối được robot thật: J2 đọc được 234.0 nằm ngoài giới hạn [-90, 135] – kiểm tra can_id, direction, zero_deg trong config/motor_config.json – vẫn ở mô phỏng
+2026-11-08 10:23:15 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM13 (921600 baud)…
+2026-11-08 10:23:22 | WARNING | Robot   | Không kết nối được robot thật: không thấy động cơ J1 (CAN ID 1), J2 (CAN ID 2), J3 (CAN ID 3), J4 (CAN ID 4) trên bus CAN – kiểm tra nguồn, dây CAN, điện trở 120 Ω và CAN ID trong config/motor_config.json – vẫn ở mô phỏng
+2026-11-08 10:23:28 | INFO    | Setting | Hiệu chỉnh góc 0: đọc encoder qua COM13 (không cấp lực)
+2026-11-08 10:23:29 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM13 (921600 baud)…
+2026-11-08 10:23:33 | WARNING | Robot   | J6: sau khi tắt nguồn động cơ chỉ nhớ góc trong 1 vòng – có 2 vị trí khả dĩ, đã chọn 116.0. Kiểm tra lại trên mô hình 3D; sai thì đặt lại mốc 0
+2026-11-08 10:23:33 | WARNING | Robot   | GX: bù +3 vòng động cơ (động cơ chỉ nhớ góc trong 1 vòng sau khi tắt nguồn) – giá trị khớp 204.49
+2026-11-08 10:23:33 | WARNING | Robot   | GX: sau khi tắt nguồn động cơ chỉ nhớ góc trong 1 vòng – có 4 vị trí khả dĩ, đã chọn 204.5. Kiểm tra lại trên mô hình 3D; sai thì đặt lại mốc 0
+2026-11-08 10:23:38 | WARNING | Robot   | Không kết nối được robot thật: không xác nhận được lệnh STOP của GX (CAN ID 7), J1 (CAN ID 1), J2 (CAN ID 2), J3 (CAN ID 3), J4 (CAN ID 4) – chưa bật lực động cơ nào – vẫn ở mô phỏng
+2026-11-08 10:23:52 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM13 (921600 baud)…
+2026-11-08 10:23:52 | WARNING | Robot   | GX: bù +3 vòng động cơ (động cơ chỉ nhớ góc trong 1 vòng sau khi tắt nguồn) – giá trị khớp 204.49
+2026-11-08 10:23:52 | WARNING | Robot   | GX: sau khi tắt nguồn động cơ chỉ nhớ góc trong 1 vòng – có 4 vị trí khả dĩ, đã chọn 204.5. Kiểm tra lại trên mô hình 3D; sai thì đặt lại mốc 0
+2026-11-08 10:23:52 | WARNING | Robot   | Không kết nối được robot thật: J2 đọc được 255.7 nằm ngoài giới hạn [-90, 135] – kiểm tra can_id, direction, zero_deg trong config/motor_config.json – vẫn ở mô phỏng
+2026-11-08 10:23:55 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM13 (921600 baud)…
+2026-11-08 10:23:56 | WARNING | Robot   | GX: bù +3 vòng động cơ (động cơ chỉ nhớ góc trong 1 vòng sau khi tắt nguồn) – giá trị khớp 204.49
+2026-11-08 10:23:56 | WARNING | Robot   | GX: sau khi tắt nguồn động cơ chỉ nhớ góc trong 1 vòng – có 4 vị trí khả dĩ, đã chọn 204.5. Kiểm tra lại trên mô hình 3D; sai thì đặt lại mốc 0
+2026-11-08 10:23:56 | WARNING | Robot   | J6: sau khi tắt nguồn động cơ chỉ nhớ góc trong 1 vòng – có 2 vị trí khả dĩ, đã chọn 116.0. Kiểm tra lại trên mô hình 3D; sai thì đặt lại mốc 0
+2026-11-08 10:23:57 | INFO    | Robot   | Đã kết nối robot thật qua COM13 (RobStride · GX→ID7 RS00, J1→ID1 EL05, J2→ID2 RS00, J3→ID3 RS00, J4→ID4 EL05, J5→ID5 EL05, J6→ID6 EL05); vị trí thực tế: GX=204.49, J1=177.92, J2=243.29, J3=-99.43, J4=39.79, J5=19.99, J6=116.02
+2026-11-08 10:23:57 | INFO    | Robot   | Hiệu chỉnh mốc 0: GX, J1, J2, J3, J4, J5, J6 – dịch động cơ về tư thế 0 của mô hình
+2026-11-08 10:23:57 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 10:24:03 | WARNING | Robot   | MỞ PHANH (thả lực để kéo tay): GX, J1, J2, J3, J4, J5, J6
+2026-11-08 10:24:06 | WARNING | Robot   | Đang kéo tay: khâu J3 ↔ sàn (0.5 mm), khâu J4 ↔ sàn (4.9 mm) – đã bật lực giữ robot tại chỗ
+2026-11-08 10:24:06 | WARNING | Safety  | PHÁT HIỆN VA CHẠM: khâu J3 ↔ sàn (0.5 mm), khâu J4 ↔ sàn (4.9 mm) – khóa cứng động cơ, robot dừng ở tư thế an toàn cuối
+2026-11-08 10:24:06 | WARNING | Robot   | Mất kết nối robot thật: J2 (CAN ID 2) không xác nhận được vị trí giữ (loc_ref đọc lại khác giá trị đã ghi) – không bật lực – đã chuyển về mô phỏng
+2026-11-08 10:24:15 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 10:24:18 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 10:24:20 | INFO    | Safety  | Mở khóa sau va chạm
+2026-11-08 10:24:22 | INFO    | App     | Chuyển sang trang Home
+2026-11-08 10:24:22 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 10:24:23 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM13 (921600 baud)…
+2026-11-08 10:24:24 | WARNING | Robot   | GX: bù +3 vòng động cơ (động cơ chỉ nhớ góc trong 1 vòng sau khi tắt nguồn) – giá trị khớp 204.49
+2026-11-08 10:24:24 | WARNING | Robot   | Không kết nối được robot thật: J2 đọc được 235.3 nằm ngoài giới hạn [-90, 135] – kiểm tra can_id, direction, zero_deg trong config/motor_config.json – vẫn ở mô phỏng
+2026-11-08 10:24:26 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM13 (921600 baud)…
+2026-11-08 10:24:27 | WARNING | Robot   | GX: bù +3 vòng động cơ (động cơ chỉ nhớ góc trong 1 vòng sau khi tắt nguồn) – giá trị khớp 204.49
+2026-11-08 10:24:28 | INFO    | Robot   | Đã kết nối robot thật qua COM13 (RobStride · GX→ID7 RS00, J1→ID1 EL05, J2→ID2 RS00, J3→ID3 RS00, J4→ID4 EL05, J5→ID5 EL05, J6→ID6 EL05); vị trí thực tế: GX=204.49, J1=177.98, J2=235.70, J3=-108.54, J4=11.90, J5=16.11, J6=116.02
+2026-11-08 10:24:28 | INFO    | Robot   | Hiệu chỉnh mốc 0: GX, J1, J2, J3, J4, J5, J6 – dịch động cơ về tư thế 0 của mô hình
+2026-11-08 10:24:28 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 10:24:29 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 10:24:29 | INFO    | Robot   | Đã đặt mốc 0 (vị trí encoder hiện tại): GX: 145.97°, J1: 250.05°, J2: 273.85°, J3: 131.32°, J4: 81.95°, J5: 119.03°, J6: 104.02°
+2026-11-08 10:24:29 | INFO    | Setting | Hiệu chỉnh góc 0 – mốc 0 mới: GX: 489.81° → 145.97°, J1: 72.08° → 250.05°, J2: 38.17° → 273.85°, J3: 239.86° → 131.32°, J4: 70.06° → 81.95°, J5: 102.94° → 119.03°, J6: -11.99° → 104.02°
+2026-11-08 10:24:33 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 10:24:36 | INFO    | App     | Đổi tốc độ: 100% → 90% (khớp quay tối đa 27 °/s, ray / TCP 90 mm/s)
+2026-11-08 10:24:38 | INFO    | App     | Đổi tốc độ: 90% → 1% (khớp quay tối đa 0.3 °/s, ray / TCP 1.0 mm/s)
+2026-11-08 10:24:39 | INFO    | App     | Đổi tốc độ: 1% → 13% (khớp quay tối đa 3.9 °/s, ray / TCP 13 mm/s)
+2026-11-08 10:24:42 | INFO    | Move    | J1 ►: 0.01 → 2.27 °
+2026-11-08 10:24:45 | INFO    | Move    | J1 ►: 2.27 → 10.36 °
+2026-11-08 10:24:52 | INFO    | Move    | J1 ►: 10.36 → 13.14 °
+2026-11-08 10:24:56 | INFO    | Move    | J1 ◄: 13.14 → 3.96 °
+2026-11-08 10:25:19 | INFO    | Move    | J3 ►: 0.01 → 12.37 °
+2026-11-08 10:25:25 | INFO    | Move    | J3 ►: 12.37 → 19.24 °
+2026-11-08 10:25:30 | INFO    | Move    | J3 ◄: 19.24 → 1.37 °
+2026-11-08 10:25:34 | INFO    | Move    | Di chuyển TCP X-: (12.15, -94.65, 502.62) → (9.43, -94.49, 501.92) mm
+2026-11-08 10:25:47 | INFO    | Move    | J4 ►: -3.81 → 28.29 °
+2026-11-08 10:25:52 | INFO    | Move    | J4 ►: 28.29 → 38.15 °
+2026-11-08 10:25:56 | INFO    | Move    | J2 ►: 3.71 → 11.05 °
+2026-11-08 10:26:12 | INFO    | Move    | J5 ►: 15.86 → 41.02 °
+2026-11-08 10:26:14 | INFO    | Move    | J6 ►: 1.42 → 5.37 °
+2026-11-08 10:26:17 | INFO    | Move    | J6 ►: 5.37 → 16.22 °
+2026-11-08 10:26:29 | INFO    | Move    | J6 ►: 16.22 → 30.28 °
+2026-11-08 10:26:38 | INFO    | App     | Đổi tốc độ: 13% → 5% (khớp quay tối đa 1.5 °/s, ray / TCP 5.0 mm/s)
+2026-11-08 10:26:44 | INFO    | Move    | Di chuyển TCP Z-: (107.13, -110.47, 462.48) → (107.25, -110.40, 462.35) mm
+2026-11-08 10:26:45 | INFO    | Move    | Di chuyển TCP Z-: (107.25, -110.40, 462.35) → (107.26, -110.39, 459.36) mm
+2026-11-08 10:27:01 | INFO    | Move    | J6 ►: 30.15 → 30.79 °
+2026-11-08 10:27:03 | INFO    | Move    | J5 ►: 40.99 → 42.35 °
+2026-11-08 10:27:04 | INFO    | Move    | J5 ►: 42.35 → 44.08 °
+2026-11-08 10:27:09 | INFO    | Move    | J4 ►: 30.20 → 36.95 °
+2026-11-08 10:27:11 | INFO    | App     | Đổi tốc độ: 5% → 10% (khớp quay tối đa 3.0 °/s, ray / TCP 10 mm/s)
+2026-11-08 10:27:14 | INFO    | Move    | J5 ►: 44.08 → 47.00 °
+2026-11-08 10:27:20 | INFO    | Move    | J4 ►: 36.95 → 52.39 °
+2026-11-08 10:27:27 | WARNING | Robot   | MỞ PHANH (thả lực để kéo tay): J5, J6
+2026-11-08 10:27:34 | INFO    | Robot   | Đóng phanh: bật lực lại, giữ tại vị trí mới
+2026-11-08 10:27:42 | WARNING | Robot   | MỞ PHANH (thả lực để kéo tay): J3, J4
+2026-11-08 10:27:56 | WARNING | Robot   | MỞ PHANH (thả lực để kéo tay): J4
+2026-11-08 10:28:25 | WARNING | Robot   | MỞ PHANH (thả lực để kéo tay): GX, J4
+2026-11-08 10:28:25 | WARNING | Robot   | MỞ PHANH (thả lực để kéo tay): GX, J1, J4
+2026-11-08 10:28:26 | WARNING | Robot   | MỞ PHANH (thả lực để kéo tay): GX, J1, J2, J4
+2026-11-08 10:28:27 | WARNING | Robot   | MỞ PHANH (thả lực để kéo tay): GX, J1, J2, J3, J4
+2026-11-08 10:28:28 | WARNING | Robot   | MỞ PHANH (thả lực để kéo tay): GX, J1, J2, J3, J4, J5
+2026-11-08 10:28:28 | WARNING | Robot   | MỞ PHANH (thả lực để kéo tay): GX, J1, J2, J3, J4, J5, J6
+2026-11-08 10:28:29 | INFO    | Robot   | Đóng phanh: bật lực lại, giữ tại vị trí mới
+2026-11-08 10:28:33 | INFO    | Move    | J2 ►: 9.21 → 11.70 °
+2026-11-08 10:28:33 | INFO    | Move    | J2 ►: 11.70 → 11.88 °
+2026-11-08 10:28:35 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 10:28:36 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 10:28:42 | INFO    | Robot   | Ngắt kết nối robot thật (COM13), chuyển về mô phỏng
+2026-11-08 10:28:42 | INFO    | App     | Đóng phần mềm
+2026-11-08 11:11:41 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 11:11:41 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 11:12:14 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 11:12:15 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:12:16 | WARNING | Move    | Di chuyển TCP Z-: chạm giới hạn khớp / gần điểm kỳ dị tại GX=4.00, J1=0.00, J2=0.00, J3=-0.00, J4=-0.00, J5=-0.00, J6=0.00
+2026-11-08 11:12:17 | INFO    | Move    | Di chuyển TCP Z-: (-0.00, -95.26, 502.69) → (-0.13, -91.27, 485.16) mm
+2026-11-08 11:12:18 | INFO    | Move    | Di chuyển TCP Z-: (-0.13, -91.27, 485.16) → (-0.13, -91.26, 383.46) mm
+2026-11-08 11:12:20 | WARNING | Move    | Di chuyển TCP Z+: chạm giới hạn khớp / gần điểm kỳ dị tại GX=4.01, J1=0.83, J2=4.18, J3=-8.21, J4=0.38, J5=-0.81, J6=3.65
+2026-11-08 11:12:21 | INFO    | Move    | Di chuyển TCP Z+: (-0.13, -91.26, 383.46) → (-0.13, -91.26, 502.69) mm
+2026-11-08 11:12:22 | WARNING | Move    | Di chuyển TCP X-: chạm giới hạn khớp / gần điểm kỳ dị tại GX=4.00, J1=-1.01, J2=-11.17, J3=-0.01, J4=-0.02, J5=1.01, J6=11.15
+2026-11-08 11:12:23 | INFO    | Move    | Di chuyển TCP X-: (-0.13, -91.26, 502.69) → (-81.84, -89.87, 495.09) mm
+2026-11-08 11:12:25 | WARNING | Move    | Di chuyển TCP X+: chạm giới hạn khớp / gần điểm kỳ dị tại GX=4.00, J1=1.40, J2=15.50, J3=0.01, J4=0.04, J5=-1.41, J6=-15.60
+2026-11-08 11:12:26 | INFO    | Move    | Di chuyển TCP X+: (-81.84, -89.87, 495.09) → (113.52, -88.57, 487.94) mm
+2026-11-08 11:12:28 | INFO    | Move    | Di chuyển TCP Y+: (113.52, -88.57, 487.94) → (113.53, 5.01, 487.95) mm
+2026-11-08 11:12:29 | INFO    | Move    | Di chuyển TCP Y-: (113.53, 5.01, 487.95) → (112.33, -103.13, 483.89) mm
+2026-11-08 11:14:16 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 11:14:20 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM3 (921600 baud)…
+2026-11-08 11:14:20 | WARNING | Robot   | Không kết nối được robot thật: không mở được cổng COM3: Cannot configure port, something went wrong. Original message: OSError(22, 'The parameter is incorrect.', None, 87) – kiểm tra cáp USB, đúng cổng COM chưa, và không có phần mềm khác (GUI nhóm động cơ, robstride_check) đang dùng cổng – vẫn ở mô phỏng
+2026-11-08 11:14:25 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM13 (921600 baud)…
+2026-11-08 11:14:26 | WARNING | Robot   | GX: bù +1 vòng động cơ (động cơ chỉ nhớ góc trong 1 vòng sau khi tắt nguồn) – giá trị khớp 70.57
+2026-11-08 11:14:26 | WARNING | Robot   | GX: sau khi tắt nguồn động cơ chỉ nhớ góc trong 1 vòng – có 4 vị trí khả dĩ, đã chọn 70.6. Kiểm tra lại trên mô hình 3D; sai thì đặt lại mốc 0
+2026-11-08 11:14:26 | WARNING | Robot   | J1: bù +1 vòng động cơ (động cơ chỉ nhớ góc trong 1 vòng sau khi tắt nguồn) – giá trị khớp 62.35
+2026-11-08 11:14:27 | INFO    | Robot   | Đã kết nối robot thật qua COM13 (RobStride · GX→ID7 RS00, J1→ID1 EL05, J2→ID2 RS00, J3→ID3 RS00, J4→ID4 EL05, J5→ID5 EL05, J6→ID6 EL05); vị trí thực tế: GX=70.57, J1=62.35, J2=-119.53, J3=-2.09, J4=-1.90, J5=3.92, J6=30.66
+2026-11-08 11:14:27 | INFO    | Robot   | Hiệu chỉnh mốc 0: GX, J1, J2, J3, J4, J5, J6 – dịch động cơ về tư thế 0 của mô hình
+2026-11-08 11:14:27 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:14:30 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 11:14:30 | INFO    | Robot   | Đã đặt mốc 0 (vị trí encoder hiện tại): GX: 40.02°, J1: -47.62°, J2: 154.20°, J3: 129.27°, J4: 80.04°, J5: 122.94°, J6: 134.66°
+2026-11-08 11:14:30 | INFO    | Setting | Hiệu chỉnh góc 0 – mốc 0 mới: GX: 145.97° → 40.02°, J1: 250.05° → -47.62°, J2: 273.85° → 154.20°, J3: 131.32° → 129.27°, J4: 81.95° → 80.04°, J5: 119.03° → 122.94°, J6: 104.02° → 134.66°
+2026-11-08 11:14:43 | INFO    | App     | Đổi tốc độ: 100% → 27% (khớp quay tối đa 8.1 °/s, ray / TCP 27 mm/s)
+2026-11-08 11:14:44 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:14:49 | INFO    | Move    | J1 ►: 0.02 → 2.64 °
+2026-11-08 11:14:51 | INFO    | Move    | J1 ►: 2.64 → 13.72 °
+2026-11-08 11:14:55 | INFO    | App     | Đổi tốc độ: 27% → 15% (khớp quay tối đa 4.5 °/s, ray / TCP 15 mm/s)
+2026-11-08 11:14:59 | INFO    | Move    | J1 ►: 13.72 → 26.36 °
+2026-11-08 11:15:02 | INFO    | Move    | J2 ►: 0.13 → 1.41 °
+2026-11-08 11:15:05 | INFO    | Move    | J3 ►: -0.04 → 5.73 °
+2026-11-08 11:15:07 | WARNING | Safety  | DỪNG AN TOÀN: J3 lệch bám -57.5 ° (ngưỡng 10 °) – khớp bị kẹt hoặc vướng vật cản – đã khóa, robot giữ vị trí
+2026-11-08 11:15:07 | INFO    | Move    | J2 ►: 1.41 → 7.13 °
+2026-11-08 11:15:13 | INFO    | Safety  | Mở khóa sau va chạm
+2026-11-08 11:15:14 | WARNING | Safety  | DỪNG AN TOÀN: J3 lệch bám +31.8 ° (ngưỡng 10 °) – khớp bị kẹt hoặc vướng vật cản – đã khóa, robot giữ vị trí
+2026-11-08 11:15:15 | WARNING | App     | Ngắt lực cả 7 động cơ từ thanh cảnh báo
+2026-11-08 11:15:15 | INFO    | Robot   | Ngắt kết nối robot thật (COM13), chuyển về mô phỏng
+2026-11-08 11:15:16 | INFO    | Safety  | Mở khóa sau va chạm
+2026-11-08 11:15:22 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 11:15:24 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM13 (921600 baud)…
+2026-11-08 11:15:26 | INFO    | Robot   | Đã kết nối robot thật qua COM13 (RobStride · GX→ID7 RS00, J1→ID1 EL05, J2→ID2 RS00, J3→ID3 RS00, J4→ID4 EL05, J5→ID5 EL05, J6→ID6 EL05); vị trí thực tế: GX=3.91, J1=25.52, J2=0.75, J3=2.12, J4=4.00, J5=-0.03, J6=-0.01
+2026-11-08 11:15:29 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:15:35 | INFO    | Move    | J3 ►: 2.12 → 3.18 °
+2026-11-08 11:15:36 | INFO    | Move    | J3 ►: 3.18 → 5.23 °
+2026-11-08 11:15:37 | INFO    | Move    | J3 ►: 5.23 → 7.54 °
+2026-11-08 11:15:38 | INFO    | Move    | J3 ►: 7.54 → 9.01 °
+2026-11-08 11:15:42 | INFO    | Move    | J3 ►: 9.01 → 23.75 °
+2026-11-08 11:15:46 | INFO    | Move    | J3 ►: 23.75 → 33.62 °
+2026-11-08 11:15:58 | INFO    | Move    | J4 ►: 4.00 → 46.95 °
+2026-11-08 11:16:02 | INFO    | Move    | J5 ►: -0.03 → 10.25 °
+2026-11-08 11:16:05 | INFO    | Move    | J3 ◄: 33.62 → 32.85 °
+2026-11-08 11:16:14 | INFO    | Move    | J3 ◄: 32.85 → -2.88 °
+2026-11-08 11:16:20 | INFO    | Move    | J3 ◄: -2.88 → -23.22 °
+2026-11-08 11:16:28 | INFO    | Move    | J6 ◄: -0.01 → -19.67 °
+2026-11-08 11:16:30 | INFO    | Move    | J5 ◄: 10.25 → 7.48 °
+2026-11-08 11:16:32 | INFO    | Move    | J5 ◄: 7.48 → -0.87 °
+2026-11-08 11:16:36 | INFO    | Move    | J6 ◄: -19.67 → -25.64 °
+2026-11-08 11:16:37 | INFO    | Move    | J6 ◄: -25.64 → -27.85 °
+2026-11-08 11:16:48 | WARNING | Robot   | MỞ PHANH (thả lực để kéo tay): J4, J5, J6
+2026-11-08 11:17:00 | INFO    | Robot   | Đóng phanh: bật lực lại, giữ tại vị trí mới
+2026-11-08 11:17:06 | INFO    | Move    | Hiển thị hệ trục TCP: bật
+2026-11-08 11:17:07 | INFO    | Move    | Hiển thị hệ trục TCP: tắt
+2026-11-08 11:17:16 | INFO    | Move    | J2 ◄: 0.75 → 0.14 °
+2026-11-08 11:17:17 | INFO    | Move    | J2 ◄: 0.14 → -1.64 °
+2026-11-08 11:17:17 | INFO    | Move    | J2 ◄: -1.64 → -3.38 °
+2026-11-08 11:17:18 | INFO    | Move    | J2 ◄: -3.38 → -5.04 °
+2026-11-08 11:17:19 | INFO    | Move    | J2 ◄: -5.04 → -7.01 °
+2026-11-08 11:17:20 | INFO    | Move    | J2 ◄: -7.01 → -8.17 °
+2026-11-08 11:17:21 | INFO    | Move    | J2 ◄: -8.17 → -9.51 °
+2026-11-08 11:17:22 | INFO    | Move    | J2 ◄: -9.51 → -10.98 °
+2026-11-08 11:17:22 | INFO    | Move    | J2 ◄: -10.98 → -12.11 °
+2026-11-08 11:17:23 | INFO    | Move    | J2 ◄: -12.11 → -13.54 °
+2026-11-08 11:17:24 | INFO    | Move    | J2 ◄: -13.54 → -14.75 °
+2026-11-08 11:17:25 | INFO    | Move    | J2 ◄: -14.75 → -16.04 °
+2026-11-08 11:17:26 | INFO    | Move    | J2 ◄: -16.04 → -17.08 °
+2026-11-08 11:17:26 | INFO    | Move    | J2 ◄: -17.08 → -17.70 °
+2026-11-08 11:17:27 | INFO    | Move    | J2 ◄: -17.70 → -18.96 °
+2026-11-08 11:17:28 | INFO    | Move    | J2 ◄: -18.96 → -20.03 °
+2026-11-08 11:17:29 | INFO    | Move    | J2 ◄: -20.03 → -21.05 °
+2026-11-08 11:17:36 | INFO    | Move    | J2 ►: -21.05 → -19.70 °
+2026-11-08 11:17:37 | INFO    | Move    | J2 ►: -19.70 → -17.25 °
+2026-11-08 11:17:45 | INFO    | Move    | J2 ►: -17.25 → 15.40 °
+2026-11-08 11:17:47 | INFO    | Move    | J2 ►: 15.40 → 21.50 °
+2026-11-08 11:17:50 | INFO    | Move    | J3 ◄: -23.22 → -25.17 °
+2026-11-08 11:18:01 | INFO    | Move    | J3 ◄: -25.17 → -72.78 °
+2026-11-08 11:18:05 | INFO    | Move    | J4 ►: 106.20 → 117.40 °
+2026-11-08 11:18:07 | INFO    | Move    | J3 ►: -72.78 → -70.77 °
+2026-11-08 11:18:32 | INFO    | Move    | J3 ►: -70.77 → 27.27 °
+2026-11-08 11:18:41 | INFO    | App     | Đổi tốc độ: 15% → 25% (khớp quay tối đa 7.5 °/s, ray / TCP 25 mm/s)
+2026-11-08 11:18:48 | INFO    | Move    | J3 ►: 27.27 → 67.21 °
+2026-11-08 11:18:52 | INFO    | Move    | J3 ◄: 67.21 → 58.88 °
+2026-11-08 11:19:03 | INFO    | Move    | J3 ◄: 48.88 → -9.32 °
+2026-11-08 11:19:16 | INFO    | Move    | J3 ◄: -9.32 → -103.19 °
+2026-11-08 11:19:18 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=206.56, J1=21.08, J2=-19.00, J3=77.46, J4=40.84, J5=-21.64, J6=-5.95 (tốc độ 25%)
+2026-11-08 11:19:18 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=5.51, J1=25.48, J2=21.20, J3=-101.84, J4=116.83, J5=-6.12, J6=-27.64
+2026-11-08 11:19:18 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=206.56, J1=21.08, J2=-19.00, J3=77.46, J4=40.84, J5=-21.64, J6=-5.95 (tốc độ 25%)
+2026-11-08 11:19:35 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=143.11, J1=22.47, J2=-6.31, J3=20.87, J4=64.82, J5=-16.74, J6=-12.80
+2026-11-08 11:19:38 | INFO    | App     | Chuyển sang trang Home
+2026-11-08 11:19:46 | WARNING | Safety  | DỪNG AN TOÀN: Dừng khẩn cấp – đã khóa, robot giữ vị trí
+2026-11-08 11:19:54 | INFO    | Safety  | Mở khóa sau va chạm
+2026-11-08 11:19:57 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 11:20:00 | INFO    | App     | Chuyển sang trang Home
+2026-11-08 11:20:05 | INFO    | Robot   | Ngắt kết nối robot thật (COM13), chuyển về mô phỏng
+2026-11-08 11:20:05 | INFO    | App     | Đóng phần mềm
+2026-11-08 11:24:38 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 11:24:38 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 11:24:45 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:24:47 | INFO    | Move    | J2 ►: 0.00 → 14.85 °
+2026-11-08 11:24:49 | INFO    | Move    | J3 ►: 0.00 → 19.75 °
+2026-11-08 11:24:51 | INFO    | Move    | J4 ►: 0.00 → 28.83 °
+2026-11-08 11:24:52 | INFO    | Move    | J1 ►: 0.00 → 16.51 °
+2026-11-08 11:24:53 | INFO    | Move    | J2 ►: 14.85 → 27.47 °
+2026-11-08 11:24:55 | INFO    | Move    | J2 ◄: 27.47 → 3.50 °
+2026-11-08 11:24:57 | INFO    | Move    | J5 ►: 0.00 → 18.75 °
+2026-11-08 11:24:58 | INFO    | Move    | J5 ►: 18.75 → 58.24 °
+2026-11-08 11:25:00 | INFO    | Move    | J6 ►: 0.00 → 12.37 °
+2026-11-08 11:25:00 | INFO    | Move    | J4 ►: 28.83 → 30.99 °
+2026-11-08 11:25:02 | INFO    | Move    | J3 ►: 19.75 → 39.99 °
+2026-11-08 11:25:03 | INFO    | App     | Đóng phần mềm
+2026-11-08 11:25:15 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 11:25:15 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 11:28:11 | INFO    | App     | Đóng phần mềm
+2026-11-08 11:28:47 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 11:28:47 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 11:30:45 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 11:30:51 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM3 (921600 baud)…
+2026-11-08 11:30:51 | WARNING | Robot   | Không kết nối được robot thật: không mở được cổng COM3: Cannot configure port, something went wrong. Original message: OSError(22, 'The parameter is incorrect.', None, 87) – kiểm tra cáp USB, đúng cổng COM chưa, và không có phần mềm khác (GUI nhóm động cơ, robstride_check) đang dùng cổng – vẫn ở mô phỏng
+2026-11-08 11:30:57 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM13 (921600 baud)…
+2026-11-08 11:30:58 | WARNING | Robot   | GX: bù +2 vòng động cơ (động cơ chỉ nhớ góc trong 1 vòng sau khi tắt nguồn) – giá trị khớp 111.16
+2026-11-08 11:30:58 | WARNING | Robot   | GX: sau khi tắt nguồn động cơ chỉ nhớ góc trong 1 vòng – có 4 vị trí khả dĩ, đã chọn 111.2. Kiểm tra lại trên mô hình 3D; sai thì đặt lại mốc 0
+2026-11-08 11:30:58 | WARNING | Robot   | J1: bù -1 vòng động cơ (động cơ chỉ nhớ góc trong 1 vòng sau khi tắt nguồn) – giá trị khớp -137.03
+2026-11-08 11:30:58 | WARNING | Robot   | J6: sau khi tắt nguồn động cơ chỉ nhớ góc trong 1 vòng – có 2 vị trí khả dĩ, đã chọn 134.0. Kiểm tra lại trên mô hình 3D; sai thì đặt lại mốc 0
+2026-11-08 11:30:58 | WARNING | Robot   | GX: quay quá ±720° trục động cơ (ngoài dải lệnh MIT) – khớp này chạy chế độ CSP
+2026-11-08 11:31:00 | INFO    | Robot   | Đã kết nối robot thật qua COM13 (RobStride MIT (GX: CSP) · GX→ID7 RS00, J1→ID1 EL05, J2→ID2 RS00, J3→ID3 RS00, J4→ID4 EL05, J5→ID5 EL05, J6→ID6 EL05); vị trí thực tế: GX=111.16, J1=-137.03, J2=120.23, J3=-107.00, J4=34.05, J5=-42.06, J6=134.00
+2026-11-08 11:31:00 | INFO    | Robot   | Hiệu chỉnh mốc 0: GX, J1, J2, J3, J4, J5, J6 – dịch động cơ về tư thế 0 của mô hình
+2026-11-08 11:31:00 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:31:03 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 11:31:03 | INFO    | Robot   | Đã đặt mốc 0 (vị trí encoder hiện tại): GX: 169.99°, J1: 295.04°, J2: 158.61°, J3: 132.85°, J4: 104.11°, J5: 60.89°, J6: 122.00°
+2026-11-08 11:31:03 | INFO    | Setting | Hiệu chỉnh góc 0 – mốc 0 mới: GX: 489.81° → 169.99°, J1: 72.08° → 295.04°, J2: 38.17° → 158.61°, J3: 239.86° → 132.85°, J4: 70.06° → 104.11°, J5: 102.94° → 60.89°, J6: -11.99° → 122.00°
+2026-11-08 11:31:04 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:31:09 | INFO    | Move    | J1 ►: 0.01 → 10.81 °
+2026-11-08 11:31:09 | INFO    | Move    | J1 ►: 10.81 → 13.23 °
+2026-11-08 11:31:10 | INFO    | Move    | J1 ►: 13.23 → 19.24 °
+2026-11-08 11:31:15 | INFO    | App     | Đổi tốc độ: 100% → 90% (khớp quay tối đa 27 °/s, ray / TCP 90 mm/s)
+2026-11-08 11:31:17 | INFO    | App     | Đổi tốc độ: 90% → 24% (khớp quay tối đa 7.2 °/s, ray / TCP 24 mm/s)
+2026-11-08 11:31:38 | INFO    | Move    | J1 ►: 19.24 → 123.21 °
+2026-11-08 11:31:42 | INFO    | Robot   | Ngắt kết nối robot thật (COM13), chuyển về mô phỏng
+2026-11-08 11:31:42 | INFO    | App     | Đóng phần mềm
+2026-11-08 11:32:20 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 11:32:20 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 11:32:26 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:32:28 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 11:32:30 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM13 (921600 baud)…
+2026-11-08 11:32:31 | WARNING | Robot   | GX: quay quá ±720° trục động cơ (ngoài dải lệnh MIT) – khớp này chạy chế độ CSP
+2026-11-08 11:32:32 | INFO    | Robot   | Đã kết nối robot thật qua COM13 (RobStride MIT (GX: CSP) · GX→ID7 RS00, J1→ID1 EL05, J2→ID2 RS00, J3→ID3 RS00, J4→ID4 EL05, J5→ID5 EL05, J6→ID6 EL05); vị trí thực tế: GX=3.89, J1=-97.06, J2=-10.76, J3=-0.95, J4=-15.98, J5=-3.99, J6=0.02
+2026-11-08 11:32:33 | INFO    | Robot   | Hiệu chỉnh mốc 0: GX, J1, J2, J3, J4, J5, J6 – dịch động cơ về tư thế 0 của mô hình
+2026-11-08 11:32:33 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:32:34 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 11:32:34 | INFO    | Robot   | Đã đặt mốc 0 (vị trí encoder hiện tại): GX: 184.01°, J1: 392.10°, J2: 147.76°, J3: 131.82°, J4: 88.13°, J5: 56.89°, J6: 122.02°
+2026-11-08 11:32:34 | INFO    | Setting | Hiệu chỉnh góc 0 – mốc 0 mới: GX: 169.99° → 184.01°, J1: 295.04° → 392.10°, J2: 158.61° → 147.76°, J3: 132.85° → 131.82°, J4: 104.11° → 88.13°, J5: 60.89° → 56.89°, J6: 122.00° → 122.02°
+2026-11-08 11:32:36 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:32:40 | INFO    | Move    | J1 ►: 0.00 → 2.66 °
+2026-11-08 11:32:41 | INFO    | Move    | J1 ►: 2.66 → 8.55 °
+2026-11-08 11:32:42 | INFO    | Move    | J1 ►: 8.55 → 11.02 °
+2026-11-08 11:32:45 | INFO    | App     | Đổi tốc độ: 100% → 17% (khớp quay tối đa 5.1 °/s, ray / TCP 17 mm/s)
+2026-11-08 11:32:47 | INFO    | Move    | J1 ►: 11.02 → 11.24 °
+2026-11-08 11:32:47 | INFO    | Move    | J1 ►: 11.24 → 11.58 °
+2026-11-08 11:32:48 | INFO    | Move    | J1 ►: 11.58 → 12.01 °
+2026-11-08 11:32:49 | INFO    | Move    | J1 ►: 12.01 → 12.79 °
+2026-11-08 11:32:50 | INFO    | Move    | J1 ►: 12.79 → 13.77 °
+2026-11-08 11:32:50 | INFO    | Move    | J1 ►: 13.77 → 14.34 °
+2026-11-08 11:32:51 | INFO    | Move    | J2 ►: 0.09 → 0.36 °
+2026-11-08 11:32:52 | INFO    | Move    | J2 ►: 0.36 → 0.69 °
+2026-11-08 11:32:52 | INFO    | Move    | J2 ►: 0.69 → 1.49 °
+2026-11-08 11:32:53 | INFO    | Move    | J2 ►: 1.49 → 2.17 °
+2026-11-08 11:32:54 | INFO    | Move    | J2 ►: 2.17 → 3.64 °
+2026-11-08 11:32:55 | INFO    | Move    | J2 ►: 3.64 → 4.85 °
+2026-11-08 11:32:55 | INFO    | Move    | J2 ►: 4.85 → 6.51 °
+2026-11-08 11:32:56 | INFO    | Move    | J2 ►: 6.51 → 7.69 °
+2026-11-08 11:32:57 | INFO    | Move    | J2 ►: 7.69 → 8.31 °
+2026-11-08 11:33:01 | INFO    | Move    | J1 ►: 14.34 → 14.59 °
+2026-11-08 11:33:01 | INFO    | Move    | J1 ►: 14.59 → 15.32 °
+2026-11-08 11:33:02 | INFO    | Move    | J1 ►: 15.32 → 16.03 °
+2026-11-08 11:33:03 | INFO    | Move    | J1 ►: 16.03 → 16.99 °
+2026-11-08 11:33:12 | INFO    | Move    | J1 ►: 16.99 → 64.01 °
+2026-11-08 11:33:14 | INFO    | Move    | J2 ►: 8.31 → 9.24 °
+2026-11-08 11:33:14 | INFO    | Move    | J2 ►: 9.24 → 10.88 °
+2026-11-08 11:33:16 | INFO    | Move    | J2 ►: 10.88 → 14.82 °
+2026-11-08 11:33:17 | INFO    | Move    | J3 ►: 0.09 → 0.56 °
+2026-11-08 11:33:18 | INFO    | Move    | J3 ►: 0.56 → 2.94 °
+2026-11-08 11:33:19 | INFO    | Move    | J3 ►: 2.94 → 5.21 °
+2026-11-08 11:33:37 | INFO    | Robot   | Ngắt kết nối robot thật (COM13), chuyển về mô phỏng
+2026-11-08 11:33:37 | INFO    | App     | Đóng phần mềm
+2026-11-08 11:33:58 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 11:33:58 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 11:34:01 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 11:34:29 | INFO    | App     | Chuyển sang trang Home
+2026-11-08 11:34:43 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:34:44 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 11:34:45 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 11:34:47 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM13 (921600 baud)…
+2026-11-08 11:34:48 | WARNING | Robot   | GX: quay quá ±720° trục động cơ (ngoài dải lệnh MIT) – khớp này chạy chế độ CSP
+2026-11-08 11:34:48 | INFO    | Robot   | Đã kết nối robot thật qua COM13 (RobStride MIT (GX: CSP) · GX→ID7 RS00, J1→ID1 EL05, J2→ID2 RS00, J3→ID3 RS00, J4→ID4 EL05, J5→ID5 EL05, J6→ID6 EL05); vị trí thực tế: GX=3.92, J1=-96.45, J2=10.95, J3=-1.11, J4=-8.02, J5=-66.07, J6=-0.01
+2026-11-08 11:34:48 | INFO    | Robot   | Hiệu chỉnh mốc 0: GX, J1, J2, J3, J4, J5, J6 – dịch động cơ về tư thế 0 của mô hình
+2026-11-08 11:34:48 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:34:51 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 11:34:51 | INFO    | Robot   | Đã đặt mốc 0 (vị trí encoder hiện tại): GX: 198.11°, J1: 488.52°, J2: 158.90°, J3: 132.94°, J4: 80.10°, J5: 122.94°, J6: 122.02°
+2026-11-08 11:34:51 | INFO    | Setting | Hiệu chỉnh góc 0 – mốc 0 mới: GX: 184.01° → 198.11°, J1: 392.10° → 488.52°, J2: 147.76° → 158.90°, J3: 131.82° → 132.94°, J4: 88.13° → 80.10°, J5: 56.89° → 122.94°, J6: 122.02° → 122.02°
+2026-11-08 11:34:56 | INFO    | App     | Đổi tốc độ: 100% → 90% (khớp quay tối đa 27 °/s, ray / TCP 90 mm/s)
+2026-11-08 11:34:57 | INFO    | App     | Đổi tốc độ: 90% → 20% (khớp quay tối đa 6.0 °/s, ray / TCP 20 mm/s)
+2026-11-08 11:34:59 | INFO    | App     | Đổi tốc độ: 20% → 10% (khớp quay tối đa 3.0 °/s, ray / TCP 10 mm/s)
+2026-11-08 11:35:00 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:35:13 | INFO    | Move    | GX ►: 0.00 → 43.03 mm
+2026-11-08 11:35:22 | INFO    | Move    | J1 ►: -0.03 → 20.42 °
+2026-11-08 11:35:28 | INFO    | Move    | J3 ►: 0.01 → 15.07 °
+2026-11-08 11:35:42 | INFO    | Move    | J5 ►: -0.02 → 37.91 °
+2026-11-08 11:35:45 | INFO    | App     | Đổi tốc độ: 10% → 20% (khớp quay tối đa 6.0 °/s, ray / TCP 20 mm/s)
+2026-11-08 11:35:55 | INFO    | Move    | J5 ►: 37.91 → 76.79 °
+2026-11-08 11:35:59 | INFO    | Move    | J5 ◄: 76.79 → 57.94 °
+2026-11-08 11:36:04 | INFO    | Move    | J2 ►: -0.19 → 7.05 °
+2026-11-08 11:36:05 | INFO    | Move    | J2 ►: 7.05 → 7.85 °
+2026-11-08 11:36:12 | INFO    | Move    | J4 ►: 0.00 → 33.15 °
+2026-11-08 11:36:20 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=206.56, J1=21.08, J2=-19.00, J3=77.46, J4=40.84, J5=-21.64, J6=-5.95 (tốc độ 20%)
+2026-11-08 11:36:20 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=44.38, J1=20.43, J2=7.63, J3=15.59, J4=33.21, J5=57.28, J6=-0.06
+2026-11-08 11:36:23 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=206.56, J1=21.08, J2=-19.00, J3=77.46, J4=40.84, J5=-21.64, J6=-5.95 (tốc độ 20%)
+2026-11-08 11:36:26 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=71.69, J1=20.54, J2=3.14, J3=26.01, J4=34.50, J5=43.99, J6=-1.05
+2026-11-08 11:36:49 | INFO    | Move    | Chuyển sang Step Mode
+2026-11-08 11:36:50 | INFO    | Move    | Chuyển sang Basic Mode
+2026-11-08 11:37:42 | INFO    | Move    | Di chuyển TCP Z-: (177.13, 42.76, 431.91) → (177.13, 42.76, 419.57) mm
+2026-11-08 11:37:42 | INFO    | Move    | Di chuyển TCP Z-: (177.13, 42.76, 419.57) → (177.13, 42.76, 415.87) mm
+2026-11-08 11:37:43 | INFO    | Move    | Di chuyển TCP Z-: (177.13, 42.76, 415.87) → (177.13, 42.76, 413.61) mm
+2026-11-08 11:37:51 | INFO    | Move    | Di chuyển TCP Z-: (177.13, 42.76, 413.61) → (177.13, 42.76, 321.34) mm
+2026-11-08 11:37:59 | INFO    | Move    | Di chuyển TCP Z-: (177.13, 42.76, 321.34) → (177.13, 42.77, 252.28) mm
+2026-11-08 11:38:08 | INFO    | Move    | Di chuyển TCP Z+: (177.13, 42.77, 252.28) → (177.13, 42.77, 402.60) mm
+2026-11-08 11:38:10 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 11:38:18 | INFO    | Setting | Ray GX khi giải động học ngược: Khoá ray – giữ nguyên vị trí ray; quãng tối đa 12 mm
+2026-11-08 11:38:23 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 11:38:30 | INFO    | Move    | Di chuyển TCP Z-: (177.13, 42.77, 402.60) → (177.13, 42.77, 305.00) mm
+2026-11-08 11:38:38 | INFO    | Move    | Di chuyển TCP Z+: (177.13, 42.77, 305.00) → (176.49, 41.55, 441.04) mm
+2026-11-08 11:38:50 | INFO    | Move    | Di chuyển TCP Z-: (176.49, 41.55, 441.04) → (176.49, 41.55, 422.78) mm
+2026-11-08 11:38:52 | INFO    | Move    | Di chuyển TCP Z-: (176.49, 41.55, 422.78) → (176.49, 41.56, 420.25) mm
+2026-11-08 11:38:56 | INFO    | App     | Đổi tốc độ: 20% → 8% (khớp quay tối đa 2.4 °/s, ray / TCP 8.0 mm/s)
+2026-11-08 11:39:04 | INFO    | Move    | Di chuyển TCP Z-: (176.49, 41.56, 420.25) → (176.49, 41.56, 373.02) mm
+2026-11-08 11:39:06 | INFO    | Move    | Di chuyển TCP X-: (176.49, 41.56, 373.02) → (173.44, 41.56, 373.02) mm
+2026-11-08 11:39:17 | INFO    | Move    | Di chuyển TCP X-: (173.44, 41.56, 373.02) → (96.74, 41.53, 373.01) mm
+2026-11-08 11:39:29 | INFO    | Move    | Di chuyển TCP X-: (96.74, 41.53, 373.01) → (86.59, 41.34, 372.96) mm
+2026-11-08 11:39:46 | INFO    | Move    | Di chuyển TCP Z-: (86.59, 41.34, 372.96) → (86.56, 41.35, 307.74) mm
+2026-11-08 11:39:57 | INFO    | Move    | Di chuyển TCP Y+: (86.56, 41.35, 307.74) → (86.55, 116.67, 307.74) mm
+2026-11-08 11:40:34 | INFO    | Move    | Di chuyển TCP X+: (86.55, 116.67, 307.74) → (141.13, 116.67, 307.74) mm
+2026-11-08 11:40:39 | INFO    | Move    | Di chuyển TCP Y+: (141.13, 116.67, 307.74) → (141.13, 142.20, 307.74) mm
+2026-11-08 11:40:51 | INFO    | Move    | Di chuyển TCP Y-: (141.13, 142.20, 307.74) → (141.13, 52.36, 307.74) mm
+2026-11-08 11:42:19 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 11:42:23 | INFO    | Robot   | Ngắt kết nối robot thật (COM13), chuyển về mô phỏng
+2026-11-08 11:42:23 | INFO    | App     | Đóng phần mềm
+2026-11-08 14:03:28 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 14:03:28 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 14:03:39 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:03:48 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM9 (921600 baud)…
+2026-11-08 14:03:57 | WARNING | Robot   | Không kết nối được robot thật: không thấy động cơ GX (CAN ID 7), J1 (CAN ID 1), J2 (CAN ID 2), J3 (CAN ID 3), J4 (CAN ID 4), J5 (CAN ID 5), J6 (CAN ID 6) trên bus CAN – kiểm tra nguồn, dây CAN, điện trở 120 Ω và CAN ID trong config/motor_config.json – vẫn ở mô phỏng
+2026-11-08 14:04:23 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM9 (921600 baud)…
+2026-11-08 14:04:24 | WARNING | Robot   | GX: bù +1 vòng động cơ (động cơ chỉ nhớ góc trong 1 vòng sau khi tắt nguồn) – giá trị khớp 58.86
+2026-11-08 14:04:24 | WARNING | Robot   | J1: bù +1 vòng động cơ (động cơ chỉ nhớ góc trong 1 vòng sau khi tắt nguồn) – giá trị khớp 78.12
+2026-11-08 14:04:24 | WARNING | Robot   | GX: quay quá ±720° trục động cơ (ngoài dải lệnh MIT) – khớp này chạy chế độ CSP
+2026-11-08 14:04:24 | INFO    | Robot   | Đã kết nối robot thật qua COM9 (RobStride MIT (GX: CSP) · GX→ID7 RS00, J1→ID1 EL05, J2→ID2 RS00, J3→ID3 RS00, J4→ID4 EL05, J5→ID5 EL05, J6→ID6 EL05); vị trí thực tế: GX=58.86, J1=78.12, J2=-6.74, J3=-0.83, J4=-2.25, J5=1.92, J6=-19.99
+2026-11-08 14:04:26 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:04:34 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:04:35 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 14:04:36 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:04:43 | INFO    | Robot   | Hiệu chỉnh mốc 0: GX, J1, J2, J3, J4, J5, J6 – dịch động cơ về tư thế 0 của mô hình
+2026-11-08 14:04:43 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:04:50 | INFO    | App     | Đổi tốc độ: 100% → 23% (khớp quay tối đa 6.9 °/s, ray / TCP 23 mm/s)
+2026-11-08 14:04:52 | INFO    | App     | Đổi tốc độ: 23% → 11% (khớp quay tối đa 3.3 °/s, ray / TCP 11 mm/s)
+2026-11-08 14:05:58 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:05:58 | INFO    | Robot   | Đã đặt mốc 0 (vị trí encoder hiện tại): GX: 49.99°, J1: 73.09°, J2: 152.42°, J3: 123.21°, J4: 82.54°, J5: 129.58°, J6: 102.02°
+2026-11-08 14:05:58 | INFO    | Setting | Hiệu chỉnh góc 0 – mốc 0 mới: GX: 198.11° → 49.99°, J1: 488.52° → 73.09°, J2: 158.90° → 152.42°, J3: 132.94° → 123.21°, J4: 80.10° → 82.54°, J5: 122.94° → 129.58°, J6: 122.02° → 102.02°
+2026-11-08 14:06:00 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:06:09 | INFO    | Move    | J4 ►: 0.05 → 5.19 °
+2026-11-08 14:06:24 | INFO    | Move    | J3 ►: -0.07 → 46.33 °
+2026-11-08 14:06:26 | INFO    | Move    | J2 ►: 0.18 → 4.56 °
+2026-11-08 14:06:31 | INFO    | Move    | J2 ◄: 4.56 → -7.36 °
+2026-11-08 14:06:43 | INFO    | Move    | J3 ►: 46.33 → 62.65 °
+2026-11-08 14:06:49 | INFO    | Move    | Di chuyển TCP Z-: (165.45, -95.83, 397.54) → (165.48, -93.78, 393.71) mm
+2026-11-08 14:06:54 | INFO    | Move    | Di chuyển TCP Z-: (165.48, -93.78, 393.71) → (165.48, -93.68, 346.91) mm
+2026-11-08 14:07:05 | INFO    | Move    | Di chuyển TCP Z+: (165.48, -93.68, 346.91) → (165.48, -93.90, 447.65) mm
+2026-11-08 14:07:08 | INFO    | Move    | Di chuyển TCP X-: (165.48, -93.90, 447.65) → (163.10, -93.88, 447.65) mm
+2026-11-08 14:07:16 | INFO    | Move    | Di chuyển TCP X-: (163.10, -93.88, 447.65) → (84.02, -93.15, 447.66) mm
+2026-11-08 14:07:17 | INFO    | Move    | J3 ►: 54.05 → 54.98 °
+2026-11-08 14:07:24 | INFO    | Move    | J3 ►: 54.98 → 74.44 °
+2026-11-08 14:07:42 | INFO    | Move    | J5 ►: 0.63 → 57.78 °
+2026-11-08 14:07:47 | INFO    | Move    | Di chuyển TCP Z-: (148.61, -84.55, 372.78) → (148.61, -84.55, 326.94) mm
+2026-11-08 14:07:51 | INFO    | Move    | Di chuyển TCP X-: (148.61, -84.55, 326.94) → (108.85, -84.56, 326.94) mm
+2026-11-08 14:10:02 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 14:10:06 | INFO    | Program | Thêm điểm P1 tại (108.85, -84.56, 326.94) mm
+2026-11-08 14:10:09 | INFO    | Program | Thêm điểm P2 tại (108.85, -84.56, 326.94) mm
+2026-11-08 14:10:11 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:10:11 | INFO    | App     | Cập nhật điểm P2: chuyển sang trang Move để di chuyển robot
+2026-11-08 14:10:15 | WARNING | Robot   | MỞ PHANH (thả lực để kéo tay): GX, J1, J2, J3, J4, J5, J6
+2026-11-08 14:10:19 | INFO    | Program | Cập nhật điểm P2 tới (164.80, 3.56, 385.58) mm
+2026-11-08 14:10:19 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 14:10:19 | INFO    | Robot   | Đóng phanh: bật lực lại, giữ tại vị trí mới
+2026-11-08 14:10:25 | INFO    | Program | Thêm lệnh 1: MoveL → P2
+2026-11-08 14:10:34 | INFO    | Program | Thêm lệnh 2: MoveJ → P1
+2026-11-08 14:10:50 | INFO    | Program | Nơi chạy chương trình: Chạy thật
+2026-11-08 14:10:52 | WARNING | Program | Lệnh 2: điểm P2 có GX = 3.89 nằm ngoài giới hạn [4, 381] – sửa điểm hoặc giới hạn ở trang Setting
+2026-11-08 14:10:57 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:10:57 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:11:04 | INFO    | Setting | Ray GX khi giải động học ngược: Tự do – ray và tay máy cùng giải; quãng tối đa 12 mm
+2026-11-08 14:11:04 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 14:11:05 | WARNING | Program | Lệnh 2: điểm P2 có GX = 3.89 nằm ngoài giới hạn [4, 381] – sửa điểm hoặc giới hạn ở trang Setting
+2026-11-08 14:11:23 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:11:29 | INFO    | Setting | Giới hạn ray GX: 0.0 – 381.0 mm
+2026-11-08 14:11:30 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 14:11:33 | INFO    | Program | Chạy chương trình từ lệnh 1 (2 lệnh, tốc độ chung 11%) – CHẠY THẬT trên robot
+2026-11-08 14:11:33 | INFO    | Program | Lệnh 1: MoveL → P1 (tốc độ 1%)
+2026-11-08 14:12:00 | INFO    | Program | Đã dừng chương trình
+2026-11-08 14:12:03 | INFO    | Program | Xoá lệnh 2: MoveJ → P2
+2026-11-08 14:12:06 | INFO    | Program | Chạy chương trình từ lệnh 1 (1 lệnh, tốc độ chung 11%) – CHẠY THẬT trên robot
+2026-11-08 14:12:06 | INFO    | Program | Lệnh 1: MoveL → P1 (tốc độ 1%)
+2026-11-08 14:12:27 | INFO    | Program | Đã dừng chương trình
+2026-11-08 14:12:28 | INFO    | Program | Nơi chạy chương trình: Mô phỏng
+2026-11-08 14:12:29 | INFO    | Program | Chạy chương trình từ lệnh 1 (1 lệnh, tốc độ chung 11%) – mô phỏng
+2026-11-08 14:12:29 | INFO    | Program | Lệnh 1: MoveL → P1 (tốc độ 1%)
+2026-11-08 14:12:38 | INFO    | Program | Tạm dừng chương trình tại lệnh 1
+2026-11-08 14:12:38 | INFO    | Program | Tiếp tục chương trình từ lệnh 1
+2026-11-08 14:12:39 | INFO    | Program | Tạm dừng chương trình tại lệnh 1
+2026-11-08 14:12:40 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:12:44 | INFO    | Move    | Di chuyển TCP Z-: (163.43, 1.43, 384.23) → (163.43, 1.43, 383.38) mm
+2026-11-08 14:12:45 | INFO    | Move    | Di chuyển TCP Z-: (163.43, 1.43, 383.38) → (163.43, 1.43, 376.48) mm
+2026-11-08 14:12:47 | INFO    | Move    | Di chuyển TCP Z-: (163.43, 1.43, 376.48) → (163.43, 1.43, 365.84) mm
+2026-11-08 14:12:49 | INFO    | Move    | Di chuyển TCP Z+: (163.43, 1.43, 365.84) → (163.43, 1.43, 375.85) mm
+2026-11-08 14:12:54 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:12:58 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:12:58 | INFO    | App     | Cập nhật điểm Home: chuyển sang trang Move để di chuyển robot
+2026-11-08 14:12:59 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:13:00 | INFO    | Setting | Đặt điểm Home: GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23
+2026-11-08 14:13:04 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:13:08 | WARNING | Robot   | MỞ PHANH (thả lực để kéo tay): GX, J1, J2, J3, J4, J5, J6
+2026-11-08 14:13:12 | INFO    | Robot   | Đóng phanh: bật lực lại, giữ tại vị trí mới
+2026-11-08 14:13:18 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 11%)
+2026-11-08 14:13:34 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=4.03, J1=23.67, J2=-13.51, J3=78.30, J4=-38.67, J5=78.20, J6=25.23
+2026-11-08 14:13:34 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 11%)
+2026-11-08 14:13:35 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=4.03, J1=25.17, J2=-14.71, J3=80.46, J4=-38.68, J5=78.20, J6=25.23
+2026-11-08 14:14:57 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:14:59 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 14:15:02 | INFO    | Program | Đã dừng chương trình
+2026-11-08 14:15:19 | INFO    | Program | Nơi chạy chương trình: Chạy thật
+2026-11-08 14:15:21 | INFO    | Program | Chạy chương trình từ lệnh 1 (1 lệnh, tốc độ chung 11%) – CHẠY THẬT trên robot
+2026-11-08 14:15:22 | INFO    | Program | Lệnh 1: MoveL → P1 (tốc độ 2%)
+2026-11-08 14:15:39 | INFO    | Program | Đã dừng chương trình
+2026-11-08 14:16:01 | INFO    | App     | Đổi tốc độ: 11% → 28% (khớp quay tối đa 8.4 °/s, ray / TCP 28 mm/s)
+2026-11-08 14:16:03 | INFO    | Program | Chạy chương trình từ lệnh 1 (1 lệnh, tốc độ chung 28%) – CHẠY THẬT trên robot
+2026-11-08 14:16:03 | INFO    | Program | Lệnh 1: MoveL → P1 (tốc độ 8%)
+2026-11-08 14:16:31 | INFO    | Program | Hoàn thành chương trình (27.9 s)
+2026-11-08 14:16:40 | INFO    | Program | Thêm lệnh 2: MoveL → P2
+2026-11-08 14:16:45 | INFO    | Program | Chạy chương trình từ lệnh 1 (2 lệnh, tốc độ chung 28%) – CHẠY THẬT trên robot
+2026-11-08 14:16:45 | INFO    | Program | Lệnh 1: MoveL → P1 (tốc độ 8%)
+2026-11-08 14:16:45 | INFO    | Program | Lệnh 2: MoveL → P2 (tốc độ 28%)
+2026-11-08 14:16:53 | INFO    | Program | Hoàn thành chương trình (8.3 s)
+2026-11-08 14:17:12 | INFO    | Program | Chạy chương trình từ lệnh 1 (2 lệnh, tốc độ chung 28%) – CHẠY THẬT trên robot
+2026-11-08 14:17:12 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 8%)
+2026-11-08 14:17:26 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 28%)
+2026-11-08 14:17:30 | INFO    | Program | Hoàn thành chương trình (18.5 s)
+2026-11-08 14:17:35 | INFO    | Program | Chạy chương trình từ lệnh 1 (2 lệnh, tốc độ chung 28%) – CHẠY THẬT trên robot
+2026-11-08 14:17:35 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 8%)
+2026-11-08 14:17:50 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 28%)
+2026-11-08 14:17:50 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:17:50 | INFO    | Program | Tạm dừng chương trình tại lệnh 2
+2026-11-08 14:18:10 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:18:13 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 14:18:14 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:18:15 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 14:18:17 | INFO    | Program | Tiếp tục chương trình từ lệnh 2
+2026-11-08 14:18:22 | INFO    | Program | Hoàn thành chương trình (46.5 s)
+2026-11-08 14:18:30 | INFO    | Program | Chạy chương trình từ lệnh 1 (2 lệnh, tốc độ chung 28%) – CHẠY THẬT trên robot
+2026-11-08 14:18:30 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 8%)
+2026-11-08 14:18:45 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 28%)
+2026-11-08 14:18:49 | INFO    | Program | Hoàn thành chương trình (19.4 s)
+2026-11-08 14:18:55 | INFO    | Program | Chạy chương trình từ lệnh 1 (2 lệnh, tốc độ chung 28%) – CHẠY THẬT trên robot
+2026-11-08 14:18:55 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 8%)
+2026-11-08 14:19:10 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 28%)
+2026-11-08 14:19:14 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 8%)
+2026-11-08 14:19:29 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 28%)
+2026-11-08 14:19:33 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 8%)
+2026-11-08 14:19:48 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 28%)
+2026-11-08 14:19:53 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 8%)
+2026-11-08 14:20:07 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 28%)
+2026-11-08 14:20:12 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 8%)
+2026-11-08 14:20:27 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 28%)
+2026-11-08 14:20:31 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 8%)
+2026-11-08 14:20:46 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 28%)
+2026-11-08 14:20:51 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 8%)
+2026-11-08 14:21:06 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 28%)
+2026-11-08 14:21:10 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 8%)
+2026-11-08 14:21:25 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 28%)
+2026-11-08 14:21:29 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 8%)
+2026-11-08 14:21:44 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 28%)
+2026-11-08 14:21:49 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 8%)
+2026-11-08 14:22:04 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 28%)
+2026-11-08 14:22:05 | INFO    | Program | Tạm dừng chương trình tại lệnh 2
+2026-11-08 14:22:06 | INFO    | Program | Đã dừng chương trình
+2026-11-08 14:22:08 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:22:13 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:22:16 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:22:21 | INFO    | App     | Chuyển sang trang Home
+2026-11-08 14:22:26 | INFO    | Robot   | Ngắt kết nối robot thật (COM9), chuyển về mô phỏng
+2026-11-08 14:22:26 | INFO    | App     | Đóng phần mềm
+2026-11-08 14:39:02 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 14:39:02 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 14:39:07 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:39:30 | INFO    | App     | Đóng phần mềm
+2026-11-08 14:40:56 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 14:40:56 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 14:40:59 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:41:01 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM9 (921600 baud)…
+2026-11-08 14:41:02 | WARNING | Robot   | GX: quay quá ±720° trục động cơ (ngoài dải lệnh MIT) – khớp này chạy chế độ CSP
+2026-11-08 14:41:02 | INFO    | Robot   | Đã kết nối robot thật qua COM9 (RobStride MIT (GX: CSP) · GX→ID7 RS00, J1→ID1 EL05, J2→ID2 RS00, J3→ID3 RS00, J4→ID4 EL05, J5→ID5 EL05, J6→ID6 EL05); vị trí thực tế: GX=3.89, J1=73.63, J2=-4.51, J3=17.59, J4=-16.58, J5=-1.16, J6=26.02
+2026-11-08 14:41:05 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:41:11 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:41:11 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 14:41:20 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:41:22 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 100%)
+2026-11-08 14:41:22 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=3.90, J1=71.41, J2=-5.10, J3=20.79, J4=-17.65, J5=2.67, J6=25.99
+2026-11-08 14:41:23 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 100%)
+2026-11-08 14:41:23 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=3.91, J1=68.35, J2=-5.91, J3=25.22, J4=-19.12, J5=7.96, J6=25.93
+2026-11-08 14:41:23 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 100%)
+2026-11-08 14:41:24 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=3.92, J1=65.86, J2=-6.57, J3=28.81, J4=-20.32, J5=12.25, J6=25.89
+2026-11-08 14:41:27 | INFO    | App     | Đổi tốc độ: 100% → 15% (khớp quay tối đa 4.5 °/s, ray / TCP 15 mm/s)
+2026-11-08 14:41:28 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 15%)
+2026-11-08 14:41:28 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=3.92, J1=65.74, J2=-6.60, J3=28.99, J4=-20.38, J5=12.46, J6=25.89
+2026-11-08 14:41:28 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 15%)
+2026-11-08 14:41:32 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=3.95, J1=58.08, J2=-8.63, J3=40.05, J4=-24.06, J5=25.67, J6=25.76
+2026-11-08 14:41:33 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 15%)
+2026-11-08 14:41:43 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=4.03, J1=32.55, J2=-15.39, J3=76.95, J4=-36.34, J5=69.74, J6=25.31
+2026-11-08 14:41:46 | INFO    | Robot   | Ngắt kết nối robot thật (COM9), chuyển về mô phỏng
+2026-11-08 14:41:46 | INFO    | App     | Đóng phần mềm
+2026-11-08 14:42:07 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 14:42:07 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 14:42:19 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:42:20 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM9 (921600 baud)…
+2026-11-08 14:42:21 | WARNING | Robot   | GX: quay quá ±720° trục động cơ (ngoài dải lệnh MIT) – khớp này chạy chế độ CSP
+2026-11-08 14:42:21 | INFO    | Robot   | Đã kết nối robot thật qua COM9 (RobStride MIT (GX: CSP) · GX→ID7 RS00, J1→ID1 EL05, J2→ID2 RS00, J3→ID3 RS00, J4→ID4 EL05, J5→ID5 EL05, J6→ID6 EL05); vị trí thực tế: GX=3.89, J1=7.73, J2=-22.63, J3=70.69, J4=35.42, J5=14.64, J6=26.02
+2026-11-08 14:42:22 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:42:50 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 14:43:02 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:43:04 | INFO    | Move    | GX ►: 3.89 → 23.46 mm
+2026-11-08 14:43:07 | INFO    | Move    | GX ►: 23.46 → 347.80 mm
+2026-11-08 14:43:12 | INFO    | Move    | GX ◄: 347.80 → 12.90 mm
+2026-11-08 14:43:16 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 100%)
+2026-11-08 14:43:16 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=12.73, J1=8.12, J2=-22.52, J3=70.95, J4=33.96, J5=15.89, J6=26.01
+2026-11-08 14:43:16 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 100%)
+2026-11-08 14:43:17 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=11.28, J1=11.37, J2=-21.55, J3=73.13, J4=21.85, J5=26.28, J6=25.88
+2026-11-08 14:43:17 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 100%)
+2026-11-08 14:43:18 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=10.31, J1=13.57, J2=-20.89, J3=74.60, J4=13.69, J5=33.27, J6=25.79
+2026-11-08 14:43:20 | INFO    | App     | Đổi tốc độ: 100% → 90% (khớp quay tối đa 27 °/s, ray / TCP 90 mm/s)
+2026-11-08 14:43:21 | INFO    | App     | Đổi tốc độ: 90% → 16% (khớp quay tối đa 4.8 °/s, ray / TCP 16 mm/s)
+2026-11-08 14:43:23 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 14:43:25 | INFO    | Program | Thêm điểm P1 tại (143.84, -49.35, 371.81) mm
+2026-11-08 14:43:30 | INFO    | Program | Thêm điểm P2 tại (143.84, -49.35, 371.81) mm
+2026-11-08 14:43:30 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 14:43:30 | INFO    | App     | Cập nhật điểm P2: chuyển sang trang Move để di chuyển robot
+2026-11-08 14:43:39 | INFO    | Move    | Di chuyển TCP Z-: (143.84, -49.35, 371.81) → (143.83, -49.35, 288.47) mm
+2026-11-08 14:43:41 | INFO    | Program | Cập nhật điểm P2 tới (143.83, -49.35, 288.47) mm
+2026-11-08 14:43:41 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 14:43:46 | INFO    | Program | Thêm lệnh 1: MoveJ → P1
+2026-11-08 14:43:48 | INFO    | Program | Thêm lệnh 2: MoveJ → P1
+2026-11-08 14:43:59 | INFO    | Program | Nơi chạy chương trình: Chạy thật
+2026-11-08 14:44:03 | INFO    | Program | Chạy chương trình từ lệnh 1 (2 lệnh, tốc độ chung 16%) – CHẠY THẬT trên robot
+2026-11-08 14:44:03 | INFO    | Program | Lệnh 1: MoveJ → P1 (tốc độ 16%)
+2026-11-08 14:44:12 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 5%)
+2026-11-08 14:44:42 | INFO    | Program | Hoàn thành chương trình (38.6 s)
+2026-11-08 14:46:14 | INFO    | Robot   | Ngắt kết nối robot thật (COM9), chuyển về mô phỏng
+2026-11-08 14:46:14 | INFO    | App     | Đóng phần mềm
+2026-11-08 19:42:03 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 19:42:03 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 19:42:11 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 19:42:28 | INFO    | Setting | Đổi chiều quay J6: 0 ↺ ngược KĐH → 1 ↻ thuận KĐH
+2026-11-08 19:42:29 | INFO    | Setting | Đổi chiều quay J6: 1 ↻ thuận KĐH → 0 ↺ ngược KĐH
+2026-11-08 19:42:38 | INFO    | Setting | Encoder tăng khi trục quay: ngược chiều KĐH (ccw) → thuận chiều KĐH (cw) (đổi nhãn direction mọi khớp, chiều chạy giữ nguyên)
+2026-11-08 19:42:40 | INFO    | Setting | Encoder tăng khi trục quay: thuận chiều KĐH (cw) → ngược chiều KĐH (ccw) (đổi nhãn direction mọi khớp, chiều chạy giữ nguyên)
+2026-11-08 19:42:42 | INFO    | Setting | Encoder tăng khi trục quay: ngược chiều KĐH (ccw) → thuận chiều KĐH (cw) (đổi nhãn direction mọi khớp, chiều chạy giữ nguyên)
+2026-11-08 19:42:43 | INFO    | Setting | Encoder tăng khi trục quay: thuận chiều KĐH (cw) → ngược chiều KĐH (ccw) (đổi nhãn direction mọi khớp, chiều chạy giữ nguyên)
+2026-11-08 19:42:51 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 19:42:55 | INFO    | App     | Đóng phần mềm
+2026-11-08 19:44:28 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 19:44:28 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 19:44:36 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 19:45:00 | INFO    | App     | Chuyển sang trang Home
+2026-11-08 19:45:01 | INFO    | App     | Đóng phần mềm
+2026-11-08 21:00:40 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 21:00:40 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 21:00:50 | INFO    | App     | Đóng phần mềm
+2026-11-08 21:19:54 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 21:19:54 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 21:20:14 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 21:20:18 | INFO    | Setting | Nền khung 3D: Một màu
+2026-11-08 21:20:24 | INFO    | Setting | Nền khung 3D – Màu nền: #AA5500
+2026-11-08 21:20:25 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 21:20:27 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 21:20:32 | INFO    | Setting | Nền khung 3D – Màu nền: #AAFF00
+2026-11-08 21:20:33 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 21:20:35 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 21:20:39 | INFO    | Setting | Nền khung 3D: Chuyển màu (trên → dưới)
+2026-11-08 21:20:42 | INFO    | Setting | Nền khung 3D – Màu dưới: #0055FF
+2026-11-08 21:20:43 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 21:20:58 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 21:21:00 | INFO    | Setting | Nền khung 3D: Theo giao diện (sáng / tối)
+2026-11-08 21:21:06 | INFO    | Setting | Màu khâu Khâu J6: #55FF7F
+2026-11-08 21:21:08 | INFO    | Setting | Màu các khâu về mặc định
+2026-11-08 21:21:09 | INFO    | Setting | Nền khung 3D về mặc định
+2026-11-08 21:21:12 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 21:21:16 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 21:21:16 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 21:21:17 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 21:21:19 | INFO    | Setting | Đổi giao diện: Tối
+2026-11-08 21:21:22 | INFO    | App     | Chuyển sang trang Program
+2026-11-08 21:21:23 | INFO    | App     | Chuyển sang trang Home
+2026-11-08 21:21:25 | INFO    | App     | Đóng phần mềm
+2026-11-08 22:45:44 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 22:45:44 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 22:45:57 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 22:46:09 | INFO    | Setting | Bật tự kết nối khi mở phần mềm (cổng COM12)
+2026-11-08 22:47:53 | INFO    | App     | Chuyển sang trang Move
+2026-11-08 22:47:55 | WARNING | Move    | Di chuyển TCP Z-: chạm giới hạn khớp / gần điểm kỳ dị tại GX=0.00, J1=0.00, J2=0.00, J3=-0.00, J4=0.00, J5=-0.00, J6=0.00
+2026-11-08 22:47:57 | INFO    | Move    | Di chuyển TCP Z-: (-0.00, -95.26, 502.69) → (-0.00, -95.26, 299.78) mm
+2026-11-08 22:48:00 | INFO    | Move    | Di chuyển TCP X-: (-0.00, -95.26, 299.78) → (-270.10, -95.26, 299.78) mm
+2026-11-08 22:48:02 | INFO    | Move    | Kéo thanh trượt J5: -0.00 → 11.07 °
+2026-11-08 22:48:04 | INFO    | Move    | Kéo thanh trượt J6: 67.25 → -148.13 °
+2026-11-08 22:48:07 | INFO    | Move    | Di chuyển TCP Z-: (-268.50, -94.86, 303.59) → (-268.50, -94.86, 60.05) mm
+2026-11-08 22:48:15 | INFO    | Move    | GX ◄: 36.79 → 3.33 mm
+2026-11-08 22:48:21 | INFO    | App     | Đóng phần mềm
+2026-11-08 22:48:36 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 22:48:36 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 22:48:37 | INFO    | Setting | Tự kết nối robot thật qua COM12
+2026-11-08 22:48:37 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM12 (921600 baud)…
+2026-11-08 22:48:43 | INFO    | Robot   | Ngắt kết nối robot thật (COM12), chuyển về mô phỏng
+2026-11-08 22:48:43 | INFO    | App     | Đóng phần mềm
+2026-11-08 22:53:18 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-08 22:53:18 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-08 22:53:20 | INFO    | Setting | Tự kết nối robot thật qua COM12
+2026-11-08 22:53:20 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM12 (921600 baud)…
+2026-11-08 22:53:25 | WARNING | Robot   | Không kết nối được robot thật: không mở được cổng COM12: could not open port 'COM12': OSError(22, 'The semaphore timeout period has expired.', None, 121) – kiểm tra cáp USB, đúng cổng COM chưa, và không có phần mềm khác (GUI nhóm động cơ, robstride_check) đang dùng cổng – vẫn ở mô phỏng
+2026-11-08 22:53:34 | INFO    | App     | Chuyển sang trang Setting
+2026-11-08 22:53:35 | INFO    | App     | Đóng phần mềm

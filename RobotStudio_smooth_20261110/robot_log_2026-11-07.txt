@@ -1,0 +1,14 @@
+2026-11-07 08:17:36 | INFO    | App     | Software started. Log saved to: [đường dẫn máy đã ẩn]
+2026-11-07 08:17:36 | INFO    | App     | Forward kinematics uses the DH table in config\dh_table.xml
+2026-11-07 08:17:57 | INFO    | App     | Switched to page Move
+2026-11-07 08:18:12 | INFO    | App     | Switched to page Program
+2026-11-07 08:18:12 | INFO    | App     | Switched to page Settings
+2026-11-07 08:18:59 | INFO    | Robot   | Motor mode set to CSP – cyclic synchronous position (recommended) (kp 80.0, kd 2.00) – applies from the next connection
+2026-11-07 08:19:04 | INFO    | Robot   | Motor mode set to MIT – impedance control (kp, kd) (kp 80.0, kd 2.00) – applies from the next connection
+2026-11-07 08:19:09 | INFO    | Setting | Đổi ngôn ngữ: English → Tiếng Việt
+2026-11-07 08:19:37 | INFO    | App     | Chuyển sang trang Home
+2026-11-07 08:19:42 | INFO    | App     | Chuyển sang trang Move
+2026-11-07 08:19:45 | INFO    | Move    | GX ►: 0.00 → 107.44 mm
+2026-11-07 08:19:52 | INFO    | Move    | GX ◄: 107.44 → 4.00 mm
+2026-11-07 08:19:57 | INFO    | App     | Chuyển sang trang Setting
+2026-11-07 08:19:59 | INFO    | App     | Đóng phần mềm

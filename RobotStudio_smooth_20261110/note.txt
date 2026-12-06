@@ -1,0 +1,11 @@
+git add .
+git commit -m "Mo hinh 3D ok"
+git push origin main
+
+
+pip install pyinstaller
+pyinstaller --noconsole --onefile robot_studio.py
+
+pyinstaller Robot_Simulation.spec
+
+python tools/build_release.py

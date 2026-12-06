@@ -1,0 +1,13 @@
+# File biên dịch Python tự sinh
+__pycache__/
+*.pyc
+
+# File log của phần mềm (khi chọn lưu log ngay trong thư mục dự án)
+robot_log_*.txt
+
+# Kết quả đóng gói PyInstaller (rất nặng) - phát hành file .exe qua mục Releases của GitHub
+build/
+dist/
+
+# File nén gửi cho người khác (tạo bởi tools/build_release.py)
+release/

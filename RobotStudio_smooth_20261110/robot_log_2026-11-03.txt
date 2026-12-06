@@ -1,0 +1,68 @@
+2026-11-03 09:20:46 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-03 09:20:46 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-03 09:20:51 | INFO    | App     | Chuyển sang trang Setting
+2026-11-03 09:21:07 | INFO    | Setting | Đặt điểm Home: GX=209.56, J1=21.08, J2=-19.00, J3=77.46, J4=40.84, J5=-21.64, J6=-5.95
+2026-11-03 09:21:08 | INFO    | App     | Chuyển sang trang Move
+2026-11-03 09:21:09 | INFO    | App     | Đóng phần mềm
+2026-11-03 09:41:47 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-03 09:41:47 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-03 09:42:01 | INFO    | App     | Chuyển sang trang Setting
+2026-11-03 09:42:28 | INFO    | Setting | Language changed: Tiếng Việt → English
+2026-11-03 09:42:32 | INFO    | App     | Switched to page Home
+2026-11-03 09:42:33 | INFO    | App     | Software closed
+2026-11-03 10:37:43 | INFO    | App     | Software started. Log saved to: [đường dẫn máy đã ẩn]
+2026-11-03 10:37:43 | INFO    | App     | Forward kinematics uses the DH table in config\dh_table.xml
+2026-11-03 10:37:45 | INFO    | App     | Switched to page Program
+2026-11-03 10:37:46 | INFO    | App     | Switched to page Settings
+2026-11-03 10:37:48 | INFO    | App     | Software closed
+2026-11-03 10:42:53 | INFO    | App     | Software started. Log saved to: [đường dẫn máy đã ẩn]
+2026-11-03 10:42:53 | INFO    | App     | Forward kinematics uses the DH table in config\dh_table.xml
+2026-11-03 10:43:05 | INFO    | App     | Switched to page Settings
+2026-11-03 10:43:05 | INFO    | App     | Switched to page Move
+2026-11-03 10:43:06 | INFO    | Move    | TCP frame display: on
+2026-11-03 10:43:42 | INFO    | App     | Switched to page Settings
+2026-11-03 10:44:01 | INFO    | Robot   | Motor mode set to MIT – impedance control (kp, kd) (kp 80.0, kd 2.00) – applies from the next connection
+2026-11-03 10:44:08 | INFO    | Robot   | Motor mode set to MIT – impedance control (kp, kd) (kp 81.0, kd 2.00) – applies from the next connection
+2026-11-03 10:44:10 | INFO    | Robot   | Motor mode set to MIT – impedance control (kp, kd) (kp 80.0, kd 2.00) – applies from the next connection
+2026-11-03 10:44:27 | INFO    | App     | Switched to page Program
+2026-11-03 10:44:42 | INFO    | App     | Switched to page Home
+2026-11-03 10:44:49 | INFO    | App     | Switched to page Program
+2026-11-03 10:44:49 | INFO    | App     | Switched to page Settings
+2026-11-03 10:44:50 | INFO    | Robot   | Connecting to the 7 RobStride motors on COM3 (921600 baud)…
+2026-11-03 10:44:50 | WARNING | Robot   | Could not connect to the real robot: cannot open COM3: Cannot configure port, something went wrong. Original message: OSError(22, 'The parameter is incorrect.', None, 87) – check the USB cable, the COM port, and that no other program (the motor team GUI, robstride_check) is using the port – staying in simulation
+2026-11-03 10:44:52 | INFO    | Setting | Zero calibration: reading encoders on COM3 (torque off)
+2026-11-03 10:44:52 | WARNING | Setting | Encoder read error: cannot open COM3: Cannot configure port, something went wrong. Original message: OSError(22, 'The parameter is incorrect.', None, 87) – check the USB cable, the COM port, and that no other program (the motor team GUI, robstride_check) is using the port
+2026-11-03 10:44:53 | INFO    | App     | Switched to page Home
+2026-11-03 10:45:16 | INFO    | App     | Switched to page Move
+2026-11-03 10:45:17 | INFO    | Move    | Joint frames display: on
+2026-11-03 10:45:30 | INFO    | Move    | Joint frames display: off
+2026-11-03 10:45:31 | INFO    | Move    | Joint frames display: on
+2026-11-03 10:45:52 | INFO    | App     | Switched to page Settings
+2026-11-03 10:45:52 | INFO    | App     | Switched to page Move
+2026-11-03 10:45:54 | INFO    | Move    | Home: moving to home position GX=209.56, J1=21.08, J2=-19.00, J3=77.46, J4=40.84, J5=-21.64, J6=-5.95 (speed 100%)
+2026-11-03 10:45:58 | INFO    | Move    | Home: reached home position
+2026-11-03 10:46:00 | INFO    | Move    | Home: moving to home position GX=209.56, J1=21.08, J2=-19.00, J3=77.46, J4=40.84, J5=-21.64, J6=-5.95 (speed 100%)
+2026-11-03 10:46:01 | INFO    | Move    | Home: reached home position
+2026-11-03 10:46:02 | INFO    | App     | Switched to page Settings
+2026-11-03 10:46:07 | INFO    | App     | Switched to page Move
+2026-11-03 10:46:07 | INFO    | App     | Updating point Home: switched to the Move page to move the robot
+2026-11-03 10:46:09 | INFO    | Move    | Slider J1: 21.08 → -180.00 °
+2026-11-03 10:46:13 | INFO    | Move    | Slider J1: -180.00 → 22.00 °
+2026-11-03 10:46:14 | INFO    | Move    | Home: moving to home position GX=209.56, J1=21.08, J2=-19.00, J3=77.46, J4=40.84, J5=-21.64, J6=-5.95 (speed 100%)
+2026-11-03 10:46:14 | INFO    | Move    | Home: reached home position
+2026-11-03 10:46:16 | INFO    | Move    | Auto: no target - enter joint values or X, Y, Z before pressing Auto
+2026-11-03 10:46:17 | INFO    | Move    | Home: moving to home position GX=209.56, J1=21.08, J2=-19.00, J3=77.46, J4=40.84, J5=-21.64, J6=-5.95 (speed 100%)
+2026-11-03 10:46:17 | INFO    | Move    | Home: reached home position
+2026-11-03 10:46:19 | INFO    | Move    | Slider J6: -5.95 → 360.00 °
+2026-11-03 10:46:21 | INFO    | Move    | Slider J4: 50.84 → 180.00 °
+2026-11-03 10:46:22 | WARNING | Safety  | COLLISION DETECTED: link J3 ↔ link J5 (3.8 mm) – motors locked, robot stopped at its last safe pose
+2026-11-03 10:46:22 | INFO    | Move    | Slider J5: -21.64 → 99.65 °
+2026-11-03 10:46:26 | INFO    | Safety  | Unlocked after collision
+2026-11-03 10:46:30 | INFO    | Move    | TCP frame display: off
+2026-11-03 10:46:31 | INFO    | Move    | Joint frames display: off
+2026-11-03 10:47:43 | INFO    | App     | Switched to page Program
+2026-11-03 10:47:43 | INFO    | App     | Point Home update cancelled (page switched)
+2026-11-03 10:47:45 | INFO    | App     | Switched to page Settings
+2026-11-03 10:47:45 | INFO    | App     | Switched to page Program
+2026-11-03 10:47:46 | INFO    | App     | Switched to page Home
+2026-11-03 10:50:13 | INFO    | App     | Software closed

@@ -1,0 +1,14 @@
+2026-11-06 09:27:05 | INFO    | App     | Software started. Log saved to: [đường dẫn máy đã ẩn]
+2026-11-06 09:27:05 | INFO    | App     | Forward kinematics uses the DH table in config\dh_table.xml
+2026-11-06 09:27:07 | INFO    | App     | Software started. Log saved to: [đường dẫn máy đã ẩn]
+2026-11-06 09:27:07 | INFO    | App     | Forward kinematics uses the DH table in config\dh_table.xml
+2026-11-06 09:27:18 | INFO    | App     | Software started. Log saved to: [đường dẫn máy đã ẩn]
+2026-11-06 09:27:18 | INFO    | App     | Forward kinematics uses the DH table in config\dh_table.xml
+2026-11-06 09:27:20 | INFO    | App     | Switched to page Program
+2026-11-06 09:27:21 | INFO    | App     | Switched to page Settings
+2026-11-06 09:27:24 | INFO    | Setting | Home position set: GX=206.56, J1=21.08, J2=-19.00, J3=77.46, J4=40.84, J5=-21.64, J6=-5.95
+2026-11-06 09:27:25 | INFO    | App     | Switched to page Move
+2026-11-06 09:27:26 | INFO    | App     | Switched to page Home
+2026-11-06 09:27:27 | INFO    | App     | Software closed
+2026-11-06 09:27:29 | INFO    | App     | Software closed
+2026-11-06 09:27:30 | INFO    | App     | Software closed

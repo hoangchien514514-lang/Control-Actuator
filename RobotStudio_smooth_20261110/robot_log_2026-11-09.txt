@@ -1,0 +1,156 @@
+2026-11-09 05:21:24 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-09 05:21:24 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-09 05:21:28 | INFO    | Setting | Tự kết nối robot thật qua COM12
+2026-11-09 05:21:28 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM12 (921600 baud)…
+2026-11-09 05:21:33 | INFO    | App     | Chuyển sang trang Program
+2026-11-09 05:21:34 | WARNING | Robot   | Không kết nối được robot thật: không mở được cổng COM12: could not open port 'COM12': OSError(22, 'The semaphore timeout period has expired.', None, 121) – kiểm tra cáp USB, đúng cổng COM chưa, và không có phần mềm khác (GUI nhóm động cơ, robstride_check) đang dùng cổng – vẫn ở mô phỏng
+2026-11-09 05:21:34 | INFO    | App     | Chuyển sang trang Setting
+2026-11-09 05:21:35 | INFO    | App     | Chuyển sang trang Home
+2026-11-09 05:21:38 | INFO    | App     | Chuyển sang trang Setting
+2026-11-09 05:21:39 | INFO    | App     | Chuyển sang trang Program
+2026-11-09 05:21:40 | INFO    | App     | Chuyển sang trang Move
+2026-11-09 05:21:40 | INFO    | App     | Chuyển sang trang Program
+2026-11-09 05:21:41 | INFO    | App     | Chuyển sang trang Home
+2026-11-09 05:21:41 | INFO    | App     | Chuyển sang trang Setting
+2026-11-09 05:21:42 | INFO    | App     | Chuyển sang trang Move
+2026-11-09 05:21:42 | INFO    | App     | Chuyển sang trang Setting
+2026-11-09 05:21:43 | INFO    | App     | Chuyển sang trang Program
+2026-11-09 05:21:43 | INFO    | App     | Chuyển sang trang Home
+2026-11-09 05:21:45 | INFO    | App     | Đóng phần mềm
+2026-11-09 05:59:15 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-09 05:59:15 | INFO    | App     | Môi trường: Python 3.13.15, Qt 5.15.2 (PyQt 5.15.11), PyVista 0.49.0 / VTK 9.7.0, Windows-10-10.0.19044-SP0, màn hình 1920×1080 (tỉ lệ 100%), chạy từ mã nguồn
+2026-11-09 05:59:15 | INFO    | App     | Cài đặt đang dùng: ngôn ngữ Tiếng Việt, giao diện dark, tốc độ 100%, chống va chạm bật (khoảng cách 7 mm, sàn bật), ray GX 0 … 381 mm, ray khi giải IK: Tự do – ray và tay máy cùng giải
+2026-11-09 05:59:15 | INFO    | App     | Robot thật: cổng COM12, baud 921600, tự kết nối bật; động cơ MIT – điều khiển trở kháng (kp, kd) (kp 80, kd 2), loc_kp 8, trễ nội suy 50 ms, lực giữ khi thả 0%
+2026-11-09 05:59:15 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-09 05:59:17 | INFO    | Setting | Tự kết nối robot thật qua COM12
+2026-11-09 05:59:17 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM12 (921600 baud)…
+2026-11-09 05:59:22 | INFO    | App     | Chuyển sang trang Setting
+2026-11-09 05:59:22 | WARNING | Robot   | Không kết nối được robot thật: không mở được cổng COM12: could not open port 'COM12': OSError(22, 'The semaphore timeout period has expired.', None, 121) – kiểm tra cáp USB, đúng cổng COM chưa, và không có phần mềm khác (GUI nhóm động cơ, robstride_check) đang dùng cổng – vẫn ở mô phỏng
+2026-11-09 05:59:28 | INFO    | Robot   | Lực giữ khi thả động cơ J3: 0 → 5 %
+2026-11-09 05:59:28 | INFO    | App     | Chuyển sang trang Move
+2026-11-09 05:59:30 | INFO    | Move    | Zero: bắt đầu chạy về vị trí 0 GX=0.00, J1=0.00, J2=0.00, J3=0.00, J4=0.00, J5=0.00, J6=0.00 (tốc độ 100%)
+2026-11-09 05:59:31 | INFO    | Move    | Zero: đã về vị trí 0
+2026-11-09 05:59:31 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 100%)
+2026-11-09 05:59:35 | INFO    | Move    | Home: đã về điểm Home
+2026-11-09 05:59:35 | INFO    | Move    | Zero: bắt đầu chạy về vị trí 0 GX=0.00, J1=0.00, J2=0.00, J3=0.00, J4=0.00, J5=0.00, J6=0.00 (tốc độ 100%)
+2026-11-09 05:59:39 | INFO    | Move    | Zero: đã về vị trí 0
+2026-11-09 05:59:42 | INFO    | Move    | Kéo thanh trượt J6: 0.00 → -37.45 °
+2026-11-09 05:59:52 | WARNING | Safety  | PHÁT HIỆN VA CHẠM: khâu J2 ↔ sàn (0.0 mm), khâu J3 ↔ sàn (0.0 mm), khâu J4 ↔ sàn (0.0 mm), khâu J5 ↔ sàn (0.0 mm), khâu J6 ↔ sàn (0.0 mm), bàn trượt GX ↔ khâu J2 (0.4 mm), ray (đế) ↔ khâu J2 (2.9 mm) – khóa cứng động cơ, robot dừng ở tư thế an toàn cuối
+2026-11-09 05:59:52 | WARNING | App     | Qt báo: QWindowsWindow::setGeometry: Unable to set geometry 1963x1017+0+23 (frame: 1979x1056-8-8) on QWidgetWindow/"RobotStudioAppClassWindow" on "[đường dẫn máy đã ẩn]". Resulting geometry: 1920x1017+0+23 (frame: 1936x1056-8-8) margins: 8, 31, 8, 8 minimum size: 1963x644 MINMAXINFO maxSize=0,0 maxpos=0,0 mintrack=1979,683 maxtrack=0,0)
+2026-11-09 05:59:53 | INFO    | Move    | Kéo thanh trượt J2: 0.00 → 66.69 °
+2026-11-09 05:59:55 | INFO    | Safety  | Mở khóa sau va chạm
+2026-11-09 05:59:57 | WARNING | Safety  | PHÁT HIỆN VA CHẠM: khâu J2 ↔ sàn (0.0 mm), khâu J3 ↔ sàn (0.0 mm), khâu J4 ↔ sàn (0.0 mm), khâu J5 ↔ sàn (0.0 mm), khâu J6 ↔ sàn (0.0 mm), bàn trượt GX ↔ khâu J2 (0.4 mm), ray (đế) ↔ khâu J2 (2.9 mm) – khóa cứng động cơ, robot dừng ở tư thế an toàn cuối
+2026-11-09 05:59:58 | INFO    | Move    | Kéo thanh trượt J2: 66.69 → 55.70 °
+2026-11-09 05:59:59 | INFO    | Safety  | Mở khóa sau va chạm
+2026-11-09 06:00:05 | INFO    | Move    | Kéo thanh trượt J1: 0.00 → -8.03 °
+2026-11-09 06:00:08 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 100%)
+2026-11-09 06:00:08 | INFO    | Move    | Home: dừng giữa chừng (đã thả nút) tại GX=0.13, J1=-6.92, J2=53.45, J3=2.61, J4=-1.20, J5=2.43, J6=-35.50
+2026-11-09 06:00:09 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 100%)
+2026-11-09 06:00:12 | INFO    | Move    | Home: đã về điểm Home
+2026-11-09 06:00:16 | INFO    | App     | Chuyển sang trang Setting
+2026-11-09 06:00:39 | INFO    | App     | Chuyển sang trang Home
+2026-11-09 06:00:39 | INFO    | App     | Chuyển sang trang Move
+2026-11-09 06:00:43 | INFO    | App     | Chuyển sang trang Program
+2026-11-09 06:00:43 | INFO    | App     | Chuyển sang trang Home
+2026-11-09 06:00:45 | INFO    | App     | Chuyển sang trang Program
+2026-11-09 06:00:46 | INFO    | App     | Đóng phần mềm
+2026-11-09 06:16:12 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-09 06:16:12 | INFO    | App     | Môi trường: Python 3.13.15, Qt 5.15.2 (PyQt 5.15.11), PyVista 0.49.0 / VTK 9.7.0, Windows-10-10.0.19044-SP0, màn hình 1920×1080 (tỉ lệ 100%), chạy từ mã nguồn
+2026-11-09 06:16:12 | INFO    | App     | Cài đặt đang dùng: ngôn ngữ Tiếng Việt, giao diện dark, tốc độ 100%, chống va chạm bật (khoảng cách 7 mm, sàn bật), ray GX 0 … 381 mm, ray khi giải IK: Tự do – ray và tay máy cùng giải
+2026-11-09 06:16:12 | INFO    | App     | Robot thật: cổng COM12, baud 921600, tự kết nối bật; động cơ MIT – điều khiển trở kháng (kp, kd) (kp 80, kd 2), loc_kp 8, trễ nội suy 50 ms, lực giữ khi thả J1 0%, J2 0%, J3 5%, J4 0%, J5 0%, J6 0%
+2026-11-09 06:16:12 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-09 06:16:14 | INFO    | Setting | Tự kết nối robot thật qua COM12
+2026-11-09 06:16:14 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM12 (921600 baud)…
+2026-11-09 06:16:19 | WARNING | Robot   | Không kết nối được robot thật: không mở được cổng COM12: could not open port 'COM12': OSError(22, 'The semaphore timeout period has expired.', None, 121) – kiểm tra cáp USB, đúng cổng COM chưa, và không có phần mềm khác (GUI nhóm động cơ, robstride_check) đang dùng cổng – vẫn ở mô phỏng
+2026-11-09 06:16:41 | INFO    | App     | Chuyển sang trang Setting
+2026-11-09 06:16:42 | INFO    | App     | Chuyển sang trang Move
+2026-11-09 06:16:49 | INFO    | Move    | GX ►: 0.00 → 381.00 mm
+2026-11-09 06:16:51 | INFO    | Move    | J1 ►: 0.00 → 45.61 °
+2026-11-09 06:16:52 | INFO    | Move    | J2 ►: 0.00 → 29.19 °
+2026-11-09 06:16:54 | INFO    | Move    | J3 ►: 0.00 → 39.85 °
+2026-11-09 06:16:56 | WARNING | Move    | Di chuyển TCP Z+: chạm giới hạn khớp / gần điểm kỳ dị tại GX=381.00, J1=45.90, J2=45.34, J3=-0.06, J4=0.24, J5=-0.20, J6=23.52
+2026-11-09 06:16:56 | INFO    | Move    | Di chuyển TCP Z+: (285.21, 536.17, 330.56) → (280.53, 533.31, 374.95) mm
+2026-11-09 06:16:59 | INFO    | Move    | Di chuyển TCP Z-: (280.53, 533.31, 374.95) → (280.53, 533.31, 222.96) mm
+2026-11-09 06:17:01 | WARNING | Safety  | PHÁT HIỆN VA CHẠM: ray (đế) ↔ khâu J3 (6.3 mm) – khóa cứng động cơ, robot dừng ở tư thế an toàn cuối
+2026-11-09 06:17:02 | INFO    | Move    | Di chuyển TCP X-: (280.53, 533.31, 222.96) → (127.96, 533.31, 222.96) mm
+2026-11-09 06:17:15 | INFO    | Move    | Di chuyển TCP Z+: (127.96, 533.31, 222.96) → (127.96, 533.31, 222.96) mm
+2026-11-09 06:17:17 | INFO    | Safety  | Mở khóa sau va chạm
+2026-11-09 06:17:19 | INFO    | Move    | Di chuyển TCP Z+: (127.96, 533.31, 222.96) → (127.96, 533.31, 336.28) mm
+2026-11-09 06:17:22 | INFO    | Move    | Di chuyển TCP Y+: (127.96, 533.31, 336.28) → (127.96, 590.86, 336.28) mm
+2026-11-09 06:17:24 | INFO    | Move    | Di chuyển TCP Y-: (127.96, 590.86, 336.28) → (127.96, 496.04, 336.28) mm
+2026-11-09 06:17:25 | INFO    | Move    | Home: bắt đầu chạy về điểm Home GX=4.05, J1=27.65, J2=-16.69, J3=84.03, J4=-38.70, J5=78.20, J6=25.23 (tốc độ 100%)
+2026-11-09 06:17:31 | INFO    | Move    | Home: đã về điểm Home
+2026-11-09 06:17:40 | INFO    | Move    | J1 ►: 27.65 → 91.16 °
+2026-11-09 06:17:43 | INFO    | Move    | J2 ◄: -16.69 → -58.05 °
+2026-11-09 06:17:45 | INFO    | Move    | J2 ►: -58.05 → -46.16 °
+2026-11-09 06:17:47 | INFO    | Move    | J3 ►: 84.03 → 134.61 °
+2026-11-09 06:17:52 | INFO    | Move    | J4 ►: -38.70 → 89.38 °
+2026-11-09 06:18:03 | INFO    | App     | Chuyển sang trang Setting
+2026-11-09 06:18:08 | INFO    | Safety  | Khoảng cách an toàn chống va chạm: 7 → 5 mm
+2026-11-09 06:18:13 | INFO    | App     | Chuyển sang trang Program
+2026-11-09 06:18:23 | INFO    | Program | Thêm điểm P1 tại (78.11, 7.16, 151.11) mm
+2026-11-09 06:18:26 | INFO    | Program | Thêm lệnh 1: MoveL → P1
+2026-11-09 06:18:28 | INFO    | Program | Thêm điểm P2 tại (78.11, 7.16, 151.11) mm
+2026-11-09 06:18:30 | INFO    | App     | Chuyển sang trang Move
+2026-11-09 06:18:30 | INFO    | App     | Cập nhật điểm P2: chuyển sang trang Move để di chuyển robot
+2026-11-09 06:18:33 | INFO    | Move    | Kéo thanh trượt GX: 4.05 → 191.79 mm
+2026-11-09 06:18:36 | INFO    | Move    | Kéo thanh trượt J1: 91.16 → -28.04 °
+2026-11-09 06:18:37 | INFO    | Move    | Kéo thanh trượt J2: -46.16 → 16.66 °
+2026-11-09 06:18:39 | INFO    | Move    | Kéo thanh trượt J3: 134.61 → 54.51 °
+2026-11-09 06:18:41 | INFO    | Move    | Kéo thanh trượt J4: 89.38 → -0.41 °
+2026-11-09 06:18:42 | INFO    | Move    | Kéo thanh trượt J5: 78.20 → 68.53 °
+2026-11-09 06:18:44 | INFO    | Program | Cập nhật điểm P2 tới (208.62, -11.81, 320.99) mm
+2026-11-09 06:18:44 | INFO    | App     | Chuyển sang trang Program
+2026-11-09 06:18:49 | INFO    | Program | Thêm lệnh 2: MoveJ → P2
+2026-11-09 06:18:56 | INFO    | Program | Sửa lệnh 2: tốc độ 100% → 50%
+2026-11-09 06:18:58 | INFO    | Program | Chạy chương trình từ lệnh 1 (2 lệnh, tốc độ chung 100%) – mô phỏng
+2026-11-09 06:18:58 | INFO    | Program | Lệnh 1: MoveL → P1 (tốc độ 100%)
+2026-11-09 06:19:04 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 50%)
+2026-11-09 06:19:12 | INFO    | Program | Hoàn thành chương trình (13.9 s)
+2026-11-09 06:19:21 | INFO    | Program | Chạy chương trình từ lệnh 1 (2 lệnh, tốc độ chung 100%) – mô phỏng
+2026-11-09 06:19:21 | INFO    | Program | Lệnh 1: MoveL → P1 (tốc độ 100%)
+2026-11-09 06:19:26 | INFO    | Program | Lệnh 2: MoveJ → P2 (tốc độ 50%)
+2026-11-09 06:19:34 | INFO    | Program | Hoàn thành chương trình (13.9 s)
+2026-11-09 06:19:40 | WARNING | Safety  | DỪNG AN TOÀN: Dừng khẩn cấp – đã khóa, robot giữ vị trí
+2026-11-09 06:19:42 | INFO    | Safety  | Mở khóa sau va chạm
+2026-11-09 06:19:42 | INFO    | App     | Chuyển sang trang Home
+2026-11-09 06:19:44 | INFO    | App     | Đóng phần mềm
+2026-11-09 09:38:35 | INFO    | App     | Khởi động phần mềm. Log lưu tại: [đường dẫn máy đã ẩn]
+2026-11-09 09:38:35 | INFO    | App     | Môi trường: Python 3.13.15, Qt 5.15.2 (PyQt 5.15.11), PyVista 0.49.0 / VTK 9.7.0, Windows-10-10.0.19044-SP0, màn hình 1920×1080 (tỉ lệ 100%), chạy từ mã nguồn
+2026-11-09 09:38:35 | INFO    | App     | Cài đặt đang dùng: ngôn ngữ Tiếng Việt, giao diện dark, tốc độ 100%, chống va chạm bật (khoảng cách 5 mm, sàn bật), ray GX 0 … 381 mm, ray khi giải IK: Tự do – ray và tay máy cùng giải
+2026-11-09 09:38:35 | INFO    | App     | Robot thật: cổng COM12, baud 921600, tự kết nối bật; động cơ MIT – điều khiển trở kháng (kp, kd) (kp 80, kd 2), loc_kp 8, trễ nội suy 50 ms, lực giữ khi thả J1 0%, J2 0%, J3 5%, J4 0%, J5 0%, J6 0%
+2026-11-09 09:38:35 | INFO    | App     | Động học thuận theo bảng DH trong config\dh_table.xml
+2026-11-09 09:38:37 | INFO    | Setting | Tự kết nối robot thật qua COM12
+2026-11-09 09:38:37 | INFO    | Robot   | Kết nối 7 động cơ RobStride qua COM12 (921600 baud)…
+2026-11-09 09:38:43 | WARNING | Robot   | Không kết nối được robot thật: không mở được cổng COM12: could not open port 'COM12': OSError(22, 'The semaphore timeout period has expired.', None, 121) – kiểm tra cáp USB, đúng cổng COM chưa, và không có phần mềm khác (GUI nhóm động cơ, robstride_check) đang dùng cổng – vẫn ở mô phỏng
+2026-11-09 09:38:45 | INFO    | App     | Chuyển sang trang Move
+2026-11-09 09:39:49 | INFO    | App     | Chuyển sang trang Setting
+2026-11-09 09:39:51 | INFO    | App     | Chuyển sang trang Program
+2026-11-09 09:40:04 | INFO    | App     | Chuyển sang trang Move
+2026-11-09 09:40:06 | WARNING | Move    | Di chuyển TCP Z-: chạm giới hạn khớp / gần điểm kỳ dị tại GX=0.00, J1=0.66, J2=3.98, J3=-7.68, J4=0.13, J5=-0.66, J6=3.54
+2026-11-09 09:40:08 | INFO    | Move    | Di chuyển TCP Z-: (0.07, -95.26, 502.69) → (0.07, -95.26, 346.17) mm
+2026-11-09 09:40:11 | WARNING | Move    | Di chuyển TCP Z+: chạm giới hạn khớp / gần điểm kỳ dị tại GX=0.01, J1=-0.82, J2=3.60, J3=-6.44, J4=-0.01, J5=0.83, J6=2.92
+2026-11-09 09:40:12 | INFO    | Move    | Di chuyển TCP Z+: (0.07, -95.26, 346.17) → (0.07, -95.26, 502.69) mm
+2026-11-09 09:40:13 | WARNING | Move    | Di chuyển TCP X-: chạm giới hạn khớp / gần điểm kỳ dị tại GX=0.00, J1=-1.01, J2=-11.07, J3=0.00, J4=-0.01, J5=0.99, J6=11.08
+2026-11-09 09:40:14 | INFO    | Move    | Di chuyển TCP X-: (0.07, -95.26, 502.69) → (-84.94, -93.75, 494.47) mm
+2026-11-09 09:40:18 | WARNING | Move    | Di chuyển TCP X+: chạm giới hạn khớp / gần điểm kỳ dị tại GX=0.00, J1=1.44, J2=16.03, J3=0.03, J4=0.04, J5=-1.48, J6=-16.09
+2026-11-09 09:40:19 | INFO    | Move    | Di chuyển TCP X+: (-84.94, -93.75, 494.47) → (118.64, -92.33, 486.60) mm
+2026-11-09 09:40:21 | WARNING | Move    | Di chuyển TCP Z-: chạm giới hạn khớp / gần điểm kỳ dị tại GX=3.98, J1=-0.50, J2=5.52, J3=20.40, J4=1.65, J5=0.33, J6=-27.51
+2026-11-09 09:40:22 | INFO    | Move    | Di chuyển TCP Z-: (118.64, -92.33, 486.60) → (118.64, -92.33, 337.78) mm
+2026-11-09 09:40:25 | INFO    | Move    | J6 ►: -65.62 → -52.14 °
+2026-11-09 09:40:28 | INFO    | Move    | J5 ►: -0.44 → 90.92 °
+2026-11-09 09:40:31 | INFO    | Move    | Di chuyển TCP Z-: (127.49, -70.43, 318.08) → (127.48, -70.43, 265.29) mm
+2026-11-09 09:40:33 | INFO    | Move    | Di chuyển TCP X-: (127.48, -70.43, 265.29) → (49.44, -70.43, 265.29) mm
+2026-11-09 09:40:35 | INFO    | Move    | Di chuyển TCP Y+: (49.44, -70.43, 265.29) → (49.44, 58.87, 265.29) mm
+2026-11-09 09:40:38 | INFO    | Move    | Di chuyển TCP Y-: (49.44, 58.87, 265.29) → (49.44, 3.76, 265.29) mm
+2026-11-09 09:40:39 | INFO    | Move    | Di chuyển TCP Z+: (49.44, 3.76, 265.29) → (49.44, 3.76, 289.67) mm
+2026-11-09 09:40:40 | INFO    | Move    | Di chuyển TCP X-: (49.44, 3.76, 289.67) → (25.91, 3.76, 289.67) mm
+2026-11-09 09:40:42 | INFO    | Move    | J6 ►: -43.61 → -39.27 °
+2026-11-09 09:40:43 | INFO    | Move    | J5 ►: 94.75 → 99.14 °
+2026-11-09 09:40:48 | INFO    | Move    | Auto: bắt đầu chạy tới J5=100.00 (tốc độ 100%)
+2026-11-09 09:40:49 | INFO    | Move    | Auto: đã tới đích, TCP tại (26.11, 5.70, 289.90) mm
+2026-11-09 09:40:53 | INFO    | Move    | Hiển thị hệ trục TCP: bật
+2026-11-09 09:40:54 | INFO    | Move    | Hiển thị hệ trục các khớp: bật
+2026-11-09 09:41:21 | INFO    | App     | Chuyển sang trang Program
+2026-11-09 09:41:21 | INFO    | App     | Chuyển sang trang Home
+2026-11-09 09:41:26 | INFO    | App     | Đóng phần mềm
