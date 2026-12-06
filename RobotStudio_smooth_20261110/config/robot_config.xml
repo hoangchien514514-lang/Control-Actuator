@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RobotConfig>
+    <!-- Khâu 1 (Gốc không gian) -->
+    <Link id="1" name="RAIL">
+        <AbsolutePosition x="0.0" y="0.0" z="0.0" />
+    </Link>
+    
+    <!-- Khâu 2: Tịnh tiến theo Y (Rail trượt - Hành trình từ -1000mm đến 1000mm) -->
+    <Link id="2" name="BASE" axis="y" min="0.00" max="400">
+        <AbsolutePosition x="0.0" y="0.0" z="44.5" />
+    </Link>
+
+    <!-- Khâu 3: Xoay quanh trục Z (Quay toàn bệ - Giới hạn xoay 360 độ) -->
+    <Link id="3" name="LINK1" axis="z" min="-180" max="180">
+        <AbsolutePosition x="0.0" y="0.0" z="44.5" />
+    </Link>
+
+    <!-- Khâu 4: Xoay quanh trục Y (Gập vai - Thường giới hạn tránh đập vào bệ) -->
+    <Link id="4" name="LINK2" axis="y" min="-90" max="135">
+        <AbsolutePosition x="0.144027" y="-50.763673" z="75.5" />
+    </Link>
+
+    <!-- Khâu 5: Xoay quanh trục Y (Gập khuỷu tay) -->
+    <Link id="5" name="LINK3" axis="y" min="-150" max="150">
+        <AbsolutePosition x="0.144091" y="-50.763673" z="273.925000" />
+    </Link>
+    
+    <!-- Khâu 6: Xoay quanh trục X (Xoắn cẳng tay) -->
+    <Link id="6" name="LINK4" axis="y" min="-180" max="180">
+        <AbsolutePosition x="0.098435" y="-29.764013" z="437.190886" />
+    </Link>
+    
+    <!-- Khâu 7: Xoay quanh trục Y (Gập cổ tay) -->
+    <Link id="7" name="LINK5" axis="z" min="-120" max="120">
+        <AbsolutePosition x="0.037155" y="-73.763859" z="458.690774" />
+    </Link>
+    
+    <!-- Khâu 8: Xoay quanh trục Y (Xoay mặt bích - Có thể xoay 360 độ) -->
+    <Link id="8" name="LINK6" axis="y" min="-360" max="360">
+        <AbsolutePosition x="0.069427" y="-95.263835" z="502.690774" />
+    </Link>
+</RobotConfig>

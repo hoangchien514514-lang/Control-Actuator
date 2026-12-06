@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  BẢNG DENAVIT–HARTENBERG CHUẨN – robot 7 trục (ray GX + 6 khớp quay J1 … J6)
+  Phần mềm tính động học thuận theo bảng này:
+      T_TCP = T_base · A_1(GX) · A_2(J1) · … · A_7(J6) · T_tool
+      A_i   = Rz(theta_i) · Tz(d_i) · Tx(a_i) · Rx(alpha_i)
+  Khớp quay (revolute):      theta_i = q_i + theta   (theta là góc lệch gốc); d, a, alpha là hằng số
+  Khớp tịnh tiến (prismatic): d_i = q_GX + d        (d là độ lệch gốc); theta, a, alpha là hằng số
+  q_i: giá trị khớp hiển thị trên phần mềm. Đơn vị: mm và độ.
+  Base: hệ DH 0 so với hệ gốc; Tool: hệ TCP so với hệ DH cuối; x y z (mm), rx ry rz (°, thứ tự Rz·Ry·Rx).
+  id trùng id khâu trong robot_config.xml; name, link, type chỉ để đọc.
+  Lập tự động từ config/robot_config.xml. source_hash là dấu của robot_config.xml đã dùng: sửa robot_config.xml
+  (gốc khâu, trục khớp, tên khâu) thì lần mở phần mềm sau tự lập lại file này (bảng cũ chép sang dh_table.xml.bak).
+  Sửa tay bảng này thì giữ nguyên source_hash để phần mềm không ghi đè.
+-->
+<DHTable convention="standard" length_unit="mm" angle_unit="deg" source_hash="33b8ae0aa691be5b">
+    <Base x="0" y="0" z="44.5" rx="-90" ry="0" rz="0" />
+    <Joint id="2" name="GX" link="BASE" type="prismatic" theta="0" d="0" a="0" alpha="90" />
+    <Joint id="3" name="J1" link="LINK1" type="revolute" theta="0" d="31" a="0.144027" alpha="-90" />
+    <Joint id="4" name="J2" link="LINK2" type="revolute" theta="-89.999982" d="0" a="198.425" alpha="0" />
+    <Joint id="5" name="J3" link="LINK3" type="revolute" theta="-0.016041" d="0" a="163.265892" alpha="0" />
+    <Joint id="6" name="J4" link="LINK4" type="revolute" theta="-89.983978" d="-73.763859" a="0.06128" alpha="-90" />
+    <Joint id="7" name="J5" link="LINK5" type="revolute" theta="180" d="65.499888" a="0.032272" alpha="-90" />
+    <Joint id="8" name="J6" link="LINK6" type="revolute" theta="0" d="-21.499976" a="0" alpha="0" />
+    <Tool x="0" y="0" z="0" rx="180" ry="0" rz="0" />
+</DHTable>

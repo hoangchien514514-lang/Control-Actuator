@@ -1,0 +1,109 @@
+{
+  "_huong_dan": [
+    "Gán mỗi khớp GX, J1..J6 của phần mềm với 1 động cơ RobStride trên bus CAN. Đọc docs/robstride_7_motor.md trước khi sửa.",
+    "can_id    : CAN ID theo cấu hình robot hiện tại: GX -> 7, J1 -> 1, J2 -> 2 ... J6 -> 6. Không được trùng nhau.",
+    "profile   : 'RS00' hoặc 'EL05' (dòng động cơ thật đang lắp ở khớp đó): ID 1, 2, 3 = RS00; ID 4, 5, 6, 7 = EL05.",
+    "direction : chiều trục ra động cơ quay khi khớp quay theo chiều dương của mô hình 3D (giá trị khớp tăng), nhìn thẳng vào mặt trục ra (mặt bích quay) của động cơ: 1 = thuận chiều kim đồng hồ, 0 = ngược chiều kim đồng hồ. Khớp thật quay ngược mô hình 3D thì đổi 1 <-> 0 (hoặc bấm ô Chiều quay ở trang Setting -> Hiệu chỉnh).",
+    "encoder_positive : chiều trục ra quay thì góc encoder động cơ RobStride TĂNG, nhìn thẳng vào mặt trục ra: \"ccw\" (ngược chiều kim đồng hồ) hoặc \"cw\". Kiểm tra 1 lần: Setting -> Hiệu chỉnh -> Đọc encoder (không cấp lực), xoay tay trục một động cơ theo chiều kim đồng hồ: cột Đang quay phải hiện ↻ thuận KĐH; nếu không, đổi ô \"Encoder tăng khi trục quay\" ở đó (tự đổi luôn mọi direction 1 <-> 0, robot vẫn chạy như cũ). Sửa tay giá trị này thì phải đổi luôn mọi direction, nếu không cả 7 khớp sẽ quay ngược.",
+    "ratio     : tỉ số truyền NGOÀI giữa trục ra động cơ và khớp (1 nếu gắn thẳng). Không tính hộp số bên trong động cơ.",
+    "mm_per_rev: chỉ cho GX (ray): số mm ray đi được khi trục ra động cơ quay 1 vòng (bước vít me / chu vi puly).",
+    "zero_deg  : góc encoder (độ, phía trục ra động cơ) khi khớp ở vị trí 0 của mô hình. Đặt bằng: python tools/robstride_check.py --port COMx --set-zero",
+    "motion    : giới hạn tốc độ / gia tốc lệnh gửi xuống robot thật và ngưỡng an toàn (lệch bám, nhiệt độ, mô-men). mit_kp_by_joint / mit_kd_by_joint là gain MIT riêng cho GX, J1..J6; file cũ chỉ có mit_kp / mit_kd scalar sẽ được mở rộng thành cùng giá trị cho cả 7. Xem docs/robstride_7_motor.md mục 8."
+  ],
+  "baudrate": 921600,
+  "encoder_positive": "ccw",
+  "joints": {
+    "GX": {
+      "can_id": 7,
+      "profile": "EL05",
+      "direction": 0,
+      "mm_per_rev": 100.0,
+      "zero_deg": 49.9927
+    },
+    "J1": {
+      "can_id": 1,
+      "profile": "RS00",
+      "direction": 1,
+      "ratio": 1.0,
+      "zero_deg": 73.0923
+    },
+    "J2": {
+      "can_id": 2,
+      "profile": "RS00",
+      "direction": 0,
+      "ratio": 1.0,
+      "zero_deg": 152.4157
+    },
+    "J3": {
+      "can_id": 3,
+      "profile": "RS00",
+      "direction": 1,
+      "ratio": 1.0,
+      "zero_deg": 123.2052
+    },
+    "J4": {
+      "can_id": 4,
+      "profile": "EL05",
+      "direction": 0,
+      "ratio": 1.0,
+      "zero_deg": 82.5434
+    },
+    "J5": {
+      "can_id": 5,
+      "profile": "EL05",
+      "direction": 1,
+      "ratio": 1.0,
+      "zero_deg": 129.5792
+    },
+    "J6": {
+      "can_id": 6,
+      "profile": "EL05",
+      "direction": 0,
+      "ratio": 1.0,
+      "zero_deg": 102.0171
+    }
+  },
+  "motion": {
+    "max_speed_deg": 90.0,
+    "max_speed_mm": 150.0,
+    "max_acc_deg": 360.0,
+    "max_acc_mm": 600.0,
+    "follow_error_deg": 10.0,
+    "follow_error_mm": 20.0,
+    "follow_error_time_s": 0.25,
+    "temp_warn_c": 60.0,
+    "temp_stop_c": 75.0,
+    "torque_warn_ratio": 0.9,
+    "loc_kp": 8.0,
+    "target_delay_s": 0.05,
+    "control_mode": "csp",
+    "mit_kp": 80.0,
+    "mit_kd": 2.0,
+    "mit_kp_by_joint": {
+      "GX": 80.0,
+      "J1": 80.0,
+      "J2": 80.0,
+      "J3": 80.0,
+      "J4": 80.0,
+      "J5": 80.0,
+      "J6": 80.0
+    },
+    "mit_kd_by_joint": {
+      "GX": 2.0,
+      "J1": 2.0,
+      "J2": 2.0,
+      "J3": 2.0,
+      "J4": 2.0,
+      "J5": 2.0,
+      "J6": 2.0
+    },
+    "release_hold_pct": {
+      "J1": 0.0,
+      "J2": 0.0,
+      "J3": 5.0,
+      "J4": 0.0,
+      "J5": 0.0,
+      "J6": 0.0
+    }
+  }
+}
